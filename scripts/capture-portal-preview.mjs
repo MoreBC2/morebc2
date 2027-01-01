@@ -56,6 +56,11 @@ try {
             assert.ok(info.cardVisible, label + ': directory hidden');
           }
           if (name === 'home') {
+            const themeSelect = page.locator('starlight-theme-select select:visible').first();
+            assert.ok(await themeSelect.count(), label + ': theme control unavailable');
+            await themeSelect.selectOption(theme === 'light' ? 'dark' : 'light');
+            assert.equal(await page.locator('html').getAttribute('data-theme'), theme === 'light' ? 'dark' : 'light', label + ': theme switch');
+            await themeSelect.selectOption('auto');
             assert.ok(info.heroImage, label + ': coin emblem not loaded');
             assert.equal(info.primaryColor, 'rgb(248, 152, 37)', label + ': primary action color');
           }

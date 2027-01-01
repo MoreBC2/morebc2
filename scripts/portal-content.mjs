@@ -17,7 +17,7 @@ function escape(value) {
 
 export function renderDirectoryGrid() {
   const cards = directoryEntries.map(({ title, route, description, featured }) =>
-    `<a class="archive-directory-card${featured ? ' archive-directory-card--featured' : ''}" href="${route}"><span class="archive-card-title">${escape(title)}<span class="archive-arrow" aria-hidden="true">↗</span></span><span class="archive-card-description">${escape(description)}</span></a>`
+    `<a class="archive-directory-card${featured ? ' archive-directory-card--featured' : ''}" href="${route}"><span class="archive-card-title">${escape(title)}<span class="archive-arrow" aria-hidden="true">→</span></span><span class="archive-card-description">${escape(description)}</span></a>`
   );
   return `<div class="archive-directory-grid">${cards.join('')}</div>`;
 }
