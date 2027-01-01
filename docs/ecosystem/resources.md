@@ -24,7 +24,7 @@ A listed resource is not automatically endorsed. Each entry states what MoreBC2 
 
 The site currently links the BitcoinII Core source/release path, explorer, node map, whitepaper, mining-pool directory, Discord, GitHub organization, X account, and wallet resources.
 
-The current homepage now describes ShockWave per-block difficulty from height 57,750 and links Core v31.1.0. Its [v29 RPC reference](https://bitcoin-ii.org/bitcoinii-corerpc-commands-v29.html) is historical/version-scoped, not the v31 authority. The project also identifies [thebitcoinii.org](https://thebitcoinii.org/) as a mirror. Project-controlled does not mean every technical statement is current.
+The current homepage now describes ShockWave per-block difficulty from height 57,750 and links Core v31.1.0. Its v29 RPC reference (`https://bitcoin-ii.org/bitcoinii-corerpc-commands-v29.html`) is historical/version-scoped, not the v31 authority; a public HEAD request returned HTTP 404 on 2027-01-01, so do not rely on that URL. The project also identifies [thebitcoinii.org](https://thebitcoinii.org/) as a mirror. Project-controlled does not mean every technical statement is current.
 
 ## BitcoinII Core repository
 
@@ -72,15 +72,15 @@ Use it to discover candidate pools, not as proof that a pool is reachable, synch
 
 ## `Bitcoin-II/wallet-bc2`
 
-**Status:** Observed source project  
-**Official:** Hosted in the Bitcoin-II GitHub organization; recommendation status not established  
+**Status:** Historical source observation; public URL returned HTTP 404 on 2027-01-01  
+**Official:** Previously hosted in the Bitcoin-II GitHub organization; current availability and recommendation status not established  
 **Type:** Web-wallet source / utility  
-**URL:** https://github.com/Bitcoin-II/wallet-bc2  
+**Historical URL:** `https://github.com/Bitcoin-II/wallet-bc2`  
 **Last checked:** 2026-09-12
 
-The repository documents a browser-based BC2 wallet with client-side key/signing functionality, node-backed API access, multiple address types, and additional on-chain messaging features.
+At the September 2026 observation, the repository documented a browser-based BC2 wallet with client-side key/signing functionality, node-backed API access, multiple address types, and additional on-chain messaging features.
 
-MoreBC2 has not run or security-audited it. See [Wallets](wallets.md) for the wallet-specific evidence boundary.
+The January HEAD result does not establish whether it moved, became private, or was removed. MoreBC2 has not run or security-audited it. See [Wallets](wallets.md) for the wallet-specific evidence boundary.
 
 ## Genesis Wallet
 

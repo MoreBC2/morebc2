@@ -24,10 +24,17 @@ const searchInput = p => p.locator('site-search dialog input[type="text"], site-
 const searchDialog = p => p.locator('site-search dialog');
 const primary = p => p.locator('.hero .sl-link-button.primary');
 
+// Give asynchronous search and code-block initialization time to finish.
+// Real navigation can cancel document-owned imports; do not mistake those
+// artificial immediate-back transitions for an initialized page failure.
+async function settle(page) {
+  await page.waitForLoadState('networkidle');
+  await page.evaluate(() => document.fonts.ready);
+}
 async function goto(page, path) {
   const response = await page.goto(base + path, { waitUntil: 'load' });
   ensure(response?.ok(), path + ' failed with ' + response?.status());
-  await page.evaluate(() => document.fonts.ready);
+  await settle(page);
   return response;
 }
 async function axeCheck(page, label, route) {
@@ -36,7 +43,7 @@ async function axeCheck(page, label, route) {
   const violations = result.violations.map(v => ({ id: v.id, impact: v.impact, description: v.description,
     nodes: v.nodes.map(n => ({ target: n.target, summary: n.failureSummary, html: n.html.slice(0, 350) })) }));
   report.accessibility.push({ label, route, passedRules: result.passes.length, incompleteRules: result.incomplete.map(x=>x.id), violations });
-  if (violations.length) report.issues.push({ label, name: 'axe WCAG A/AA ' + route, message: violations.map(x=>x.id+': '+x.nodes.length).join(', ') });
+  ensure(!violations.length, violations.map(x=>x.id+': '+x.nodes.length).join(', '));
 }
 async function noindexRoutes(dir = 'dist', root = dir) {
   const result = [];
@@ -55,7 +62,7 @@ const configs = [
   { engine: chromium, label: 'chromium-desktop-light', viewport: { width: 1440, height: 1000 }, colorScheme: 'light' },
   { engine: chromium, label: 'chromium-mobile-dark', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, colorScheme: 'dark' },
   { engine: firefox, label: 'firefox-desktop-dark', viewport: { width: 1366, height: 900 }, colorScheme: 'dark' },
-  { engine: webkit, label: 'webkit-mobile-light', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, colorScheme: 'light' },
+  { engine: webkit, label: 'webkit-mobile-light', viewport: { width: 320, height: 720 }, isMobile: true, hasTouch: true, colorScheme: 'light' },
 ];
 for (const {engine,label,...options} of configs) {
   let browser;
@@ -72,7 +79,7 @@ for (const {engine,label,...options} of configs) {
       if (u.origin === base || ['data:', 'blob:'].includes(u.protocol)) return route.continue();
       outbound.add(u.origin); return route.abort();
     });
-    page.on('pageerror', e => runtimeErrors.add(String(e.message)));
+    page.on('pageerror', e => runtimeErrors.add(page.url()+' '+String(e.message)));
     page.on('response', r => { if (r.url().startsWith(base + '/') && r.status() >= 400) sameOriginFailures.add(r.status()+' '+urlPath(r.url())); });
     page.on('requestfailed', r => { if (r.url().startsWith(base + '/') && !/aborted|cancelled/i.test(r.failure()?.errorText || '')) sameOriginFailures.add('network '+urlPath(r.url())+' '+r.failure()?.errorText); });
     await check(label,'route headings, responsive layouts, images', async () => {
@@ -95,16 +102,17 @@ for (const {engine,label,...options} of configs) {
       await primary(page).focus();
       const outline = await primary(page).evaluate(el=>({style:getComputedStyle(el).outlineStyle,width:getComputedStyle(el).outlineWidth}));
       // Keyboard activation of the actual CTA, not a scripted route change.
+      ensure(outline.style !== 'none' && parseFloat(outline.width) >= 1, 'Primary link has no visible keyboard outline');
       await primary(page).press('Enter');
-      await page.waitForURL('**/ecosystem/');
+      await page.waitForURL('**/ecosystem/'); await settle(page);
       ensure(await page.locator('.archive-directory-card').count()===8,'Directory cards missing');
       for (const item of directoryEntries) {
         const card=page.locator('.archive-directory-card[href="'+item.route+'"]');
         await card.click();
-        await page.waitForURL('**'+item.route);
+        await page.waitForURL('**'+item.route); await settle(page);
         ensure(await page.locator('main h1').count()===1,'No destination heading '+item.route);
         await page.goBack({waitUntil:'load'});
-        await page.waitForURL('**/ecosystem/');
+        await page.waitForURL('**/ecosystem/'); await settle(page);
       }
       return {cards:8,keyboardOutline:outline};
     });
@@ -118,15 +126,15 @@ for (const {engine,label,...options} of configs) {
       const sidebar=page.locator('#starlight__sidebar, nav.sidebar-pane, .sidebar-content').first();
       const navLink=sidebar.locator('a[href="/ecosystem/community-projects/"]').first();
       await navLink.click();
-      await page.waitForURL('**/ecosystem/community-projects/');
+      await page.waitForURL('**/ecosystem/community-projects/'); await settle(page);
       await goto(page,'/');
       const theme=page.locator('starlight-theme-select select:visible').first();
       const chosen=options.colorScheme==='dark'?'light':'dark';
       await theme.selectOption(chosen);
       ensure(await page.locator('html').getAttribute('data-theme')===chosen,'Theme did not change');
-      await primary(page).click(); await page.waitForURL('**/ecosystem/');
+      await primary(page).click(); await page.waitForURL('**/ecosystem/'); await settle(page);
       ensure(await page.locator('html').getAttribute('data-theme')===chosen,'Theme preference lost on navigation');
-      await page.reload({waitUntil:'load'});
+      await page.reload({waitUntil:'load'}); await settle(page);
       ensure(await page.locator('html').getAttribute('data-theme')===chosen,'Theme preference lost on reload');
       await goto(page,'/');
       await page.locator('starlight-theme-select select:visible').first().selectOption('auto');
@@ -141,7 +149,7 @@ for (const {engine,label,...options} of configs) {
       const result=searchDialog(page).locator('a[href*="/ecosystem/community-projects"]').first();
       await result.waitFor({state:'visible',timeout:20000});
       await result.click();
-      await page.waitForURL('**/ecosystem/community-projects/**');
+      await page.waitForURL('**/ecosystem/community-projects/**'); await settle(page);
       ensure((await page.locator('main').innerText()).includes('BC2 Radio'),'Wrong search destination');
       await searchButton(page).focus(); await searchButton(page).press('Enter');
       await searchInput(page).waitFor({state:'visible'});
@@ -173,7 +181,7 @@ for (const {engine,label,...options} of configs) {
       ensure((await page.locator('h1').innerText()).includes('Page not found'),'404 message missing');
       ensure((await page.locator('meta[name="robots"]').getAttribute('content')).includes('noindex'),'404 indexable');
       await page.getByRole('link',{name:'Explore the ecosystem'}).click();
-      await page.waitForURL('**/ecosystem/');
+      await page.waitForURL('**/ecosystem/'); await settle(page);
       return {recoverable:true};
     });
     // Automated WCAG checks supplement (not replace) human testing.

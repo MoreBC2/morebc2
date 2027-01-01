@@ -60,7 +60,7 @@ Avoid broad `Verified` labels for third-party ecosystem services unless the veri
 
 ## Listing format
 
-```md
+```md wrap
 ### Name
 
 **Category:** Wallet / Explorer / API / Pool / Exchange / Resource / Other
