@@ -8,6 +8,8 @@
 
 ## Summary
 
+For the expanded directory, start with [Community & projects](community-projects.md) and [Mining & market analytics](market-data.md).
+
 This page tracks useful BitcoinII (BC2) project and ecosystem resources that do not fit cleanly into a single exchange, explorer, pool, or wallet entry.
 
 A listed resource is not automatically endorsed. Each entry states what MoreBC2 directly observed and what remains outside scope.
@@ -130,6 +132,10 @@ Before adding or promoting a resource:
 - move detailed wallet, explorer, API, pool, or exchange claims to the specific ecosystem page.
 
 ## Related pages
+
+- [Community & projects](community-projects.md)
+- [Mining & market analytics](market-data.md)
+- [Directory maintenance](directory-maintenance.md)
 
 - [Ecosystem index](README.md)
 - [Wallets](wallets.md)

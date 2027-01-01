@@ -46,6 +46,9 @@ Evidence is version- and environment-scoped. Historical records are preserved as
 
 ## Current public-service / exchange records
 
+- [January 2027 ecosystem currentness check](ecosystem-currentness-2027-01-01.md)
+- [Ecosystem discovery review — 2027-01-01](ecosystem-discovery-review-2027-01-01.md) (public-source observations, not runtime tests)
+
 - [Public infrastructure smoke test — 2026-09-11](public-infrastructure-smoke-test-2026-09-11.md)
 - [Exchange confirmation evidence — 2026-09-12](exchange-confirmation-evidence-2026-09-12.md)
 - [Public API/WebSocket/Electrum smoke test — 2026-07-12](public-api-electrum-smoke-test-2026-07-12.md)
@@ -100,4 +103,4 @@ When new evidence is added:
 
 **Status:** Reviewed / Partial  
 **Primary evidence checked:** BitcoinII Core `v31.1.0` release/source reviews, current MoreBC2 runtime records, current public infrastructure and exchange evidence, completed documentation-section audits, and deployment workflows  
-**Notes:** This index is current through the September 12 documentation audit sequence. Partial status reflects real remaining runtime, third-party, operational, and release-authentication work.
+**Notes:** The September 12 audit sequence is preserved with January 2027 currentness updates. Partial status reflects real remaining runtime, third-party, operational, and release-authentication work.

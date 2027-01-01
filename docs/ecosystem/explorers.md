@@ -2,7 +2,7 @@
 
 **Category:** Documentation
 **Status:** Reviewed / Time-sensitive
-**Last reviewed:** 2026-09-12
+**Last reviewed:** 2027-01-01
 
 > **2027-01-01 currentness update:** The project homepage now links explorer.bitcoin-ii.org and bc2mempool.com as primary and fallback explorer links. Frontend pages for these and bc2.live were observed; the older DDNS explorer was not reachable through the review method. September 2026 API, WebSocket and Electrum checks (including TLS certificate observations) are historical; current protocol service and certificate status have not been re-tested. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
 
@@ -79,6 +79,16 @@ That is route/rejection evidence, not successful valid-transaction broadcast evi
 Direct checks observed a working Mempool-style REST API, current tip data, a WebSocket `init` response, and `POST /api/tx` rejecting deliberately invalid transaction data `00` with HTTP 400.
 
 Again, this is not proof that a valid BC2 transaction can be broadcast through the service.
+
+## Additional explorer and network resources
+
+Public source observations dated 2027-01-01:
+
+- [KissMyHash BC2 explorer](https://explorer.kissmyhash.com/bc2-bitcoin-ii) displayed BitcoinII blocks and search functionality; freshness and independent same-tip agreement were not tested.
+- [Hashforge BC2 node map](https://www.hashforge.online/bc2nodemap/) displayed a dedicated BitcoinII node map. Node reachability, coverage and methodology were not independently checked.
+- [BC2Explorer.com](https://bc2explorer.com/) was observed redirecting to BC2 Mempool in the discovery sweep; treat it as an alias, not a separate explorer.
+
+See the [discovery review](../verification/ecosystem-discovery-review-2027-01-01.md).
 
 ## Mempool-style route family
 

@@ -472,6 +472,10 @@ The documentation separates established facts, direct observations, research, hi
 
 Start with [What is BitcoinII?](/documentation/what-is-bitcoinii/), then continue to the [BitcoinII v31.1.0 network specifications](/documentation/network-specifications/), [BitcoinII wallet guide](/wallets/wallet-guide/), [BitcoinII node and RPC guide](/nodes/node-guide/), [BitcoinII mining guide](/mining/mining-overview/), or [BitcoinII explorer resources](/documentation/explorer-resources/).
 
+## Explore the ecosystem
+
+Discover [community projects](/ecosystem/community-projects/), [mining pools](/ecosystem/mining-pools/), [block explorers](/ecosystem/explorers/), [exchange listings](/ecosystem/exchanges/), and [mining & market analytics](/ecosystem/market-data/). Each directory distinguishes public evidence from tested availability or safety.
+
 ## Building or integrating?
 
 Developers and service operators can browse the [developer documentation](/developers/), [BitcoinII RPC material](/developers/rpc-overview/), [exchange integration package](/exchange/), [hardware-wallet integration notes](/wallets/hardware-wallet-integration-notes/), and [verification records](/verification/).
@@ -482,7 +486,7 @@ Use the [evidence scale](/project/evidence-scale/), [source registry](/project/s
 
 ## Evidence first
 
-Many MoreBC2 pages are still Draft or Needs Review. Status labels are intentionally conservative. Technical claims should be checked against the cited primary source or dated observation before being treated as verified.
+MoreBC2 uses conservative status labels even after a documentation audit. Reviewed / Partial, source-reviewed, historical, and other bounded labels remain where evidence is incomplete; technical claims should be checked against the cited primary source or dated observation before being treated as verified.
 `;
 
   await fs.writeFile(path.join(outputRoot, 'index.md'), homepage, 'utf8');

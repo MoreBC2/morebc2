@@ -50,6 +50,10 @@ The current project homepage links [explorer.bitcoin-ii.org](https://explorer.bi
 
 Public API, WebSocket, Electrum, TLS certificate and multi-node synchronization checks from September are not January results. In particular, the previously observed Electrum certificate's recorded expiry is past; its replacement/current validity was not established. Shared presentation or identical response schemas do not prove independent backend operation.
 
+## Follow-up
+
+The [ecosystem discovery review](ecosystem-discovery-review-2027-01-01.md) expands public-source evidence for community projects, pools, explorers, analytics and SpotEx. It does not upgrade September runtime evidence.
+
 ## Next verification steps
 
 - Re-query public exchange asset configuration and wallet availability; distinguish current per-asset confirmation fields from generic defaults and stale notes.

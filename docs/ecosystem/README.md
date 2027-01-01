@@ -2,7 +2,7 @@
 
 **Category:** Documentation
 **Status:** Reviewed / Time-sensitive directory
-**Last reviewed:** 2026-09-12
+**Last reviewed:** 2027-01-01
 
 > **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
 
@@ -16,6 +16,10 @@ Current API behavior belongs in [API documentation](../api/README.md), live serv
 
 ## Current pages
 
+Discover independent software, services and community creations in [Community & projects](community-projects.md). Use [Mining & market analytics](market-data.md) for calculators and data providers.
+
+- [Community & projects](community-projects.md)
+- [Mining & market analytics](market-data.md)
 - [Wallets](wallets.md)
 - [Explorers](explorers.md)
 - [APIs](apis.md)
@@ -85,9 +89,9 @@ Avoid broad `Verified` labels for third-party ecosystem services unless the veri
 - Public APIs are useful for observation and cross-checking but should not replace an operator's own node for critical custody workflows.
 - Release/download links must remain bounded by the current release-authentication evidence.
 
-## Future additions
+## Adding and maintaining listings
 
-Separate pages for community projects, merchants, mining software, or libraries should be created only when there is enough directly checked material to justify maintaining a dedicated time-sensitive directory. Until then, relevant entries can live in [Resources](resources.md) or the most specific existing ecosystem page.
+Use the [directory maintenance rules](directory-maintenance.md) and [dated discovery review](../verification/ecosystem-discovery-review-2027-01-01.md). Community projects now have a dedicated page. Merchants awaiting BC2-specific payment evidence are research leads, not active merchant recommendations.
 
 ## Related pages
 

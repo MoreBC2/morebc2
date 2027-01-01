@@ -1,0 +1,58 @@
+name: BC2 ecosystem resource
+description: Submit a public BitcoinII project, service, or directory correction for review
+title: "[Ecosystem]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        MoreBC2 is an independent directory. Submissions are reviewed and not automatically listed.
+        This issue is public. Never include recovery phrases, private keys, passwords, private invites, private endpoints, or account information.
+  - type: dropdown
+    id: type
+    attributes:
+      label: Request
+      options:
+        - Add a project or resource
+        - Correct an existing entry
+        - Report a retired or unsafe link
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Resource name
+    validations:
+      required: true
+  - type: input
+    id: canonical
+    attributes:
+      label: Canonical public HTTPS URL
+      description: Prefer the operator's public website or source repository. No affiliate links or private URLs.
+    validations:
+      required: true
+  - type: textarea
+    id: relevance
+    attributes:
+      label: What does it do for native BitcoinII (BC2)?
+      description: Include type, version or maturity, and what you know about current support.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting public evidence
+      description: Links to operator documentation, source, announcement, or a dated read-only observation.
+    validations:
+      required: true
+  - type: input
+    id: operator
+    attributes:
+      label: Public maintainer or operator (optional)
+      description: Only public project contact or handle, if known.
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Before submitting
+      options:
+        - label: I have included only public information and no private credentials, wallet recovery material, or private endpoints.
+          required: true

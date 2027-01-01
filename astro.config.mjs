@@ -24,6 +24,7 @@ export default defineConfig({
             { label: 'What is BitcoinII?', link: '/documentation/what-is-bitcoinii/' },
             { label: 'Hardware-wallet integration', link: '/wallets/hardware-wallet-integration-notes/' },
             { label: 'Project status', link: '/project/project-status/' },
+            { label: 'Community & projects', link: '/ecosystem/community-projects/' },
           ],
         },
         generatedSection('Documentation', 'documentation'),

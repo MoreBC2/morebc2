@@ -121,9 +121,34 @@ The BitcoinII project website currently links MiningPoolStats as the place to vi
 
 It is an aggregator, not evidence that every listed pool is reachable, synced, paying correctly, or independently operated. Pool-specific claims should be checked against the pool itself.
 
+## Additional public BC2 pool listings
+
+Review date: 2027-01-01. Each linked operator page names BitcoinII or BC2. These are observations of listings or documentation only. No stratum, recent-block, template, payout or chain-identity comparison was performed. Check current operator instructions; no fee or port promises are copied into this table.
+
+| Pool | Public evidence |
+|---|---|
+| [LetsMine](https://letsmine.it/) | BC2 coin and recent-block display observed; project-listed. |
+| [Mining-Dutch](https://www.mining-dutch.nl/pools/bitcoinii.php) | Dedicated BC2 mining guide observed; project-listed. |
+| [SneakAttack](https://sneakattack.se/) | BC2 solo configuration page observed; project-listed. |
+| [SoloFury](https://solofury.com/) | Operator lists BitcoinII; project-listed. |
+| [BCMonster](https://bcmonster.com/bitcoin-ii-bc2-mining-pool.html) | Dedicated BC2 operator guide observed; see detailed dated evidence above. |
+| [SoloPool.eu](https://solopool.eu/bc2) | Dedicated BC2 pool page observed. |
+| [SoloPool.org](https://bc2.solopool.org/help) | Indexed operator BC2 configuration/help; direct retrieval showed only a cookie notice. |
+| [Hash-Hut](https://hash-hut.net/mining/bitcoin-ii) | Dedicated BC2 pool page observed. |
+| [PowerHash](https://powerhash.org/bc2) | Dedicated BC2 solo pool page observed. |
+| [Hash'n'Omletz](https://hashnomletz.com/connect) | BC2 connection instructions observed. |
+| [BTCB2 Pools](https://btcb2pools.com/coins/bc2/) | Dedicated BC2 page advertising SOLO and PPLNS. |
+| [Blackshirt Pool](https://www.blkshirtpool.com/bc2/connect.html) | Dedicated BC2 connection page observed. |
+
+MolePool, NitroPool and SoloHash are project-listed; the fresh public check did not yield readable BC2 operator pages. They remain candidates, rather than independently qualified active pools. SoloPool.eu and SoloPool.org are distinct websites; do not infer independent backends from domains. Other leads including JellyFC Pool need additional direct evidence before inclusion as a current listing.
+
+See [mining analytics and monitoring](market-data.md) and the [dated discovery review](../verification/ecosystem-discovery-review-2027-01-01.md).
+
 ## Historical or retired pools
 
 Recent indexed text of [Kryptex’s BC2 mining notice](https://pool.kryptex.com/en/articles/bitcoin2-bc2-mining-en) announced its BC2 pool shutdown effective 2026-09-18. Do not list it as an active BC2 pool based on older setup guides.
+
+[CWI-MKPool](https://mkpool.com/) states the previous mining service closed on 2026-10-30. Its successor does not establish BC2 support. Do not list the retired service as an active BC2 pool.
 
 ## Other historical/current candidates
 
