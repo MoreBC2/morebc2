@@ -4,7 +4,7 @@ import starlight from '@astrojs/starlight';
 const generatedSection = (label, directory) => ({
   label,
   collapsed: true,
-  autogenerate: { directory, collapsed: true },
+  items: [{ autogenerate: { directory } }],
 });
 
 export default defineConfig({
