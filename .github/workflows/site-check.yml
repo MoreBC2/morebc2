@@ -49,8 +49,8 @@ jobs:
       - name: Install preview browser (review branch only)
         if: github.head_ref == 'site/protocol-archive'
         run: |
-          npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
-          npx playwright install chromium
+          npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1 axe-core@4.10.3
+          npx playwright install --with-deps chromium firefox webkit
 
       - name: Render Protocol Archive desktop and mobile previews
         if: github.head_ref == 'site/protocol-archive'
@@ -59,12 +59,22 @@ jobs:
           server=$!
           trap 'kill "$server" || true' EXIT
           node scripts/capture-portal-preview.mjs
+          node scripts/check-release-browser.mjs
+
+      - name: Observe external ecosystem links (read-only, review only)
+        if: always() && github.head_ref == 'site/protocol-archive'
+        continue-on-error: true
+        run: |
+          mkdir -p release-qa
+          node scripts/check-ecosystem-links.mjs > release-qa/external-link-report.json
 
       - name: Upload rendered visual review pack
         if: always() && github.head_ref == 'site/protocol-archive'
         uses: actions/upload-artifact@v4
         with:
           name: protocol-archive-preview
-          path: visual-preview/
+          path: |
+            visual-preview/
+            release-qa/
           retention-days: 14
           if-no-files-found: warn
