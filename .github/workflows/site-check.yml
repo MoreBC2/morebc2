@@ -44,3 +44,21 @@ jobs:
 
       - name: Type and content check
         run: npm run check
+
+
+      - name: Render Protocol Archive desktop and mobile previews
+        if: github.head_ref == 'site/protocol-archive'
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 --directory dist > /tmp/morebc2-preview.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          node scripts/capture-portal-preview.mjs
+
+      - name: Upload rendered visual review pack
+        if: always() && github.head_ref == 'site/protocol-archive'
+        uses: actions/upload-artifact@v4
+        with:
+          name: protocol-archive-preview
+          path: visual-preview/
+          retention-days: 14
+          if-no-files-found: warn

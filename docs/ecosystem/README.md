@@ -1,4 +1,4 @@
-# Ecosystem index
+# Explore the Bitcoin II ecosystem
 
 **Category:** Documentation
 **Status:** Reviewed / Time-sensitive directory

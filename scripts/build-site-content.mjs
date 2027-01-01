@@ -1,6 +1,7 @@
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { renderDirectoryGrid, renderCommunitySpotlight, renderStartingPaths, renderEcosystemPortal } from './portal-content.mjs';
 
 const repoRoot = process.cwd();
 const docsRoot = path.join(repoRoot, 'docs');
@@ -420,6 +421,8 @@ async function writeConverted(entry, maps, linkIssues, metadataSummary) {
   const extracted = extractDocumentMetadata(markdown, entry.sourceLabel);
   markdown = rewriteMarkdownLinks(extracted.markdown, entry.sourceKey, maps, linkIssues);
 
+  if (entry.sourceKey === 'docs/ecosystem/README.md') markdown = renderEcosystemPortal(markdown);
+
   if (!extracted.metadata.status) metadataSummary.withoutStatus.push(entry.sourceLabel);
   if (extracted.metadata.lastReviewed) {
     const value = extracted.metadata.lastReviewed;
@@ -442,43 +445,52 @@ async function writeConverted(entry, maps, linkIssues, metadataSummary) {
 
 async function writeHomepage() {
   const homepage = `---
-title: BitcoinII (BC2) technical documentation
-description: Independent, source-backed BitcoinII (BC2) documentation for Core v31.1.0 wallets, nodes, mining, explorers, APIs, ShockWave, and integrations.
+title: "MoreBC2 — Your guide to the Bitcoin II ecosystem"
+description: Independent, source-backed BitcoinII (BC2) documentation and community ecosystem directory for the Core v31.1.0 baseline.
 template: splash
 prev: false
 next: false
 hero:
-  title: MoreBC2
-  tagline: Independent, evidence-backed BitcoinII (BC2) technical documentation for the current Core v31.1.0 baseline.
+  title: Your guide to the Bitcoin II ecosystem.
+  tagline: Explore the network, find community-built projects, and learn from source-backed documentation.
+  image:
+    html: |
+      <figure class="archive-coin-plate"><img src="/brand/bitcoinii/BitcoinII.PNG" width="444" height="444" alt="Bitcoin II coin emblem with red Roman numeral II" fetchpriority="high"><figcaption>Bitcoin II emblem · <a href="https://github.com/Bitcoin-II/ForThirdParties">Upstream brand kit</a> · <a href="/brand/bitcoinii/LICENSE.txt">License</a></figcaption></figure>
   actions:
-    - text: Start with BitcoinII
+    - text: Explore the ecosystem
+      link: /ecosystem/
+      icon: right-arrow
+    - text: Read the docs
       link: /documentation/what-is-bitcoinii/
-      icon: right-arrow
-    - text: Network specifications
-      link: /documentation/network-specifications/
-      icon: right-arrow
-    - text: Verification
-      link: /verification/
+      variant: secondary
       icon: right-arrow
 ---
 
-## A map to the source of truth
-
-MoreBC2 preserves, organizes, and explains publicly verifiable information about BitcoinII (also written Bitcoin II or Bitcoin-II; ticker BC2). It is an independent technical resource, not the source of truth or an official BitcoinII project site; it is a map to the source of truth.
-
-The documentation separates established facts, direct observations, research, historical context, and open questions so readers can see how strongly each claim is supported.
-
-## New here?
-
-Start with [What is BitcoinII?](/documentation/what-is-bitcoinii/), then continue to the [BitcoinII v31.1.0 network specifications](/documentation/network-specifications/), [BitcoinII wallet guide](/wallets/wallet-guide/), [BitcoinII node and RPC guide](/nodes/node-guide/), [BitcoinII mining guide](/mining/mining-overview/), or [BitcoinII explorer resources](/documentation/explorer-resources/).
+<p class="archive-trust">Independent, community-maintained. Sources and verification dates are visible.</p>
 
 ## Explore the ecosystem
 
-Discover [community projects](/ecosystem/community-projects/), [mining pools](/ecosystem/mining-pools/), [block explorers](/ecosystem/explorers/), [exchange listings](/ecosystem/exchanges/), and [mining & market analytics](/ecosystem/market-data/). Each directory distinguishes public evidence from tested availability or safety.
+Find the people, projects and infrastructure that make Bitcoin II more than a blockchain. Each directory distinguishes public evidence from tested availability or safety.
+
+${renderDirectoryGrid()}
+
+${renderCommunitySpotlight()}
+
+[Browse the complete ecosystem directory](/ecosystem/) · [Submit a project or correction](https://github.com/MoreBC2/morebc2/issues/new?template=ecosystem-resource.yml)
+
+## New here?
+
+Find your starting point, whether you want to learn, run software or build.
+
+${renderStartingPaths()}
+
+## A map to the source of truth
+
+MoreBC2 preserves, organizes, and explains publicly verifiable information about BitcoinII (also written Bitcoin II or Bitcoin-II; ticker BC2). It is a community-maintained resource, not the official BitcoinII project site or the source of truth. The current technical baseline is Core v31.1.0.
 
 ## Building or integrating?
 
-Developers and service operators can browse the [developer documentation](/developers/), [BitcoinII RPC material](/developers/rpc-overview/), [exchange integration package](/exchange/), [hardware-wallet integration notes](/wallets/hardware-wallet-integration-notes/), and [verification records](/verification/).
+Alongside the [developer documentation](/developers/), use the [hardware-wallet integration notes](/wallets/hardware-wallet-integration-notes/), [explorer resources](/documentation/explorer-resources/) and [verification records](/verification/).
 
 ## Reviewing or contributing?
 
@@ -487,6 +499,8 @@ Use the [evidence scale](/project/evidence-scale/), [source registry](/project/s
 ## Evidence first
 
 MoreBC2 uses conservative status labels even after a documentation audit. Reviewed / Partial, source-reviewed, historical, and other bounded labels remain where evidence is incomplete; technical claims should be checked against the cited primary source or dated observation before being treated as verified.
+
+<p class="archive-signoff">Preserve the knowledge. Strengthen the ecosystem.</p>
 `;
 
   await fs.writeFile(path.join(outputRoot, 'index.md'), homepage, 'utf8');
@@ -509,7 +523,7 @@ async function main() {
       sourceLabel: sourceKey,
       outputRelative,
       route: routeFromOutput(outputRelative),
-      hidden: isSectionIndex || hiddenDocPaths.has(sourceKey),
+      hidden: (isSectionIndex && sourceKey !== 'docs/ecosystem/README.md') || hiddenDocPaths.has(sourceKey),
     });
   }
 

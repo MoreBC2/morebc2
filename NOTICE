@@ -10,6 +10,9 @@ BitcoinII Core `v31.1.0/src/pow.cpp` states separate proprietary terms for origi
 
 The current `public/favicon.svg` is an original MoreBC2 project asset created specifically for this repository. It replaced an earlier favicon whose provenance could not be established.
 
+The Bitcoin II emblem in public/brand/bitcoinii/BitcoinII.PNG is unchanged upstream artwork from the Bitcoin-II/ForThirdParties repository. Its upstream repository license and source attribution are retained alongside it; the emblem is not relicensed by MoreBC2.
+
 Package and framework dependencies retain their own licenses. Their presence in package-manager metadata does not place them under the MoreBC2 software license.
 
 See `LICENSE` for the repository licensing map and `THIRD_PARTY_NOTICES.md` for detailed provenance, attribution, exclusions, and upstream references.
+

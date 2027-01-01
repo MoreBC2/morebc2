@@ -234,6 +234,24 @@ for (const htmlFile of htmlFiles) {
   if (pageUrl.startsWith('/site/')) issues.push(`${pageUrl}: archived docs/site material leaked into deployed routes`);
 }
 
+// The public discovery portal is intentionally indexable; other hidden
+// indexes must continue to respect the existing protection and sitemap checks.
+const ecosystemRobots = routeRobots.get('/ecosystem/');
+if (!ecosystemRobots || ecosystemRobots.includes('noindex')) {
+  issues.push('/ecosystem/: expected indexable discovery portal');
+}
+for (const route of ['/', '/ecosystem/']) {
+  const file = candidateFiles(route).find(candidate => existingFiles.has(path.resolve(candidate)));
+  if (file) {
+    const html = await readHtml(file);
+    const cards = [...html.matchAll(/class="archive-directory-card(?: archive-directory-card--featured)?"/g)].length;
+    if (cards !== 8 || !html.includes('BC2 Radio')) issues.push(`${route}: expected eight directory cards and community spotlight`);
+  }
+}
+if (!existingFiles.has(path.join(distRoot,'brand','bitcoinii','BitcoinII.PNG'))) {
+  issues.push('/brand/bitcoinii/BitcoinII.PNG: missing upstream emblem');
+}
+
 for (const route of legacyRoutesExpectedNoindex) {
   const directives = routeRobots.get(route);
   if (!directives) {

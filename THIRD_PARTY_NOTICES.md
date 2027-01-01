@@ -60,6 +60,8 @@ The current `public/favicon.svg` is an original MoreBC2 project asset independen
 
 The prior favicon with unresolved provenance was removed and is not the current asset. Any future third-party logo, screenshot, icon, font, image, or dataset must be recorded separately with its source and applicable terms.
 
+The unmodified `public/brand/bitcoinii/BitcoinII.PNG` is the Bitcoin II emblem, obtained from the project-provided [ForThirdParties branding repository](https://github.com/Bitcoin-II/ForThirdParties/blob/main/BitcoinII.PNG) (Git blob `dca0a028e7cb62157b2f19948233ac444ff583b2`). The BitcoinII project [community page](https://bitcoin-ii.org/community/index.html) directs third parties to that repository. The repository-level GPL-3.0 license is preserved at [public/brand/bitcoinii/LICENSE.txt](public/brand/bitcoinii/LICENSE.txt). A separate logo-specific trademark policy was not located; the emblem identifies BitcoinII, not MoreBC2, and is outside MoreBC2's license grants. Confirm applicable brand terms before production distribution.
+
 ## Detailed audit
 
 See [`docs/THIRD_PARTY_PROVENANCE_AUDIT.md`](docs/THIRD_PARTY_PROVENANCE_AUDIT.md) for the repository-wide inventory, confidence levels, uncertainties, and the focused ShockWave and favicon rights-clearance records.
