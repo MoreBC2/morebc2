@@ -4,6 +4,8 @@
 **Status:** Draft / Evidence-linked summary
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** The project homepage now links explorer.bitcoin-ii.org and bc2mempool.com as primary and fallback explorer links. Frontend pages for these and bc2.live were observed; the older DDNS explorer was not reachable through the review method. September 2026 API, WebSocket and Electrum checks (including TLS certificate observations) are historical; current protocol service and certificate status have not been re-tested. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This section tracks public BitcoinII / BC2 infrastructure and the evidence MoreBC2 has gathered about it.
@@ -16,9 +18,9 @@ This section does **not** certify permanent uptime, synchronization, operator in
 
 Use these classes consistently:
 
-- **Official BitcoinII Explorer** — `https://bitcoinii.ddns.net/explorer/`; explicitly identifies itself as the Official BitcoinII Explorer and exposes its own materially different API surface.
+- **Historical self-identified official explorer** — `https://bitcoinii.ddns.net/explorer/`; presented a distinct API in September; January reachability unverified.
 - **Project-linked, independently operated explorer** — `https://explorer.bitcoin-ii.org`; hosted under the BitcoinII domain but identifies itself as independently run/community-funded, with CapsPool.io infrastructure.
-- **Supplemental Mempool-style services** — `https://bc2mempool.com` and `https://bc2.live`.
+- **Project-linked fallback and supplemental Mempool-style service** — `https://bc2mempool.com` and `https://bc2.live`, respectively.
 - **Electrum service** — `infra1.bitcoin-ii.org` on TCP `50008` and TLS `50009` was reachable in the 2026-09-11 read-only check.
 
 Do not treat the three Mempool-style hostnames as three independent redundancy providers without separate backend/operator evidence.

@@ -2,9 +2,13 @@
 
 **Category:** Ecosystem
 **Status:** Reviewed / Partial directory
-**Last reviewed:** 2026-09-12
+**Last reviewed:** 2027-01-01
+
+> **2027-01-01 currentness update:** Selected project, wallet, and explorer links were rechecked. Earlier runtime observations remain dated. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
 
 ## Summary
+
+For the expanded directory, start with [Community & projects](community-projects.md) and [Mining & market analytics](market-data.md).
 
 This page tracks useful BitcoinII (BC2) project and ecosystem resources that do not fit cleanly into a single exchange, explorer, pool, or wallet entry.
 
@@ -16,11 +20,11 @@ A listed resource is not automatically endorsed. Each entry states what MoreBC2 
 **Official:** Yes — project-controlled website  
 **Type:** Project portal / documentation / links  
 **URL:** https://bitcoin-ii.org/  
-**Last checked:** 2026-09-12
+**Last checked:** 2027-01-01
 
 The site currently links the BitcoinII Core source/release path, explorer, node map, whitepaper, mining-pool directory, Discord, GitHub organization, X account, and wallet resources.
 
-Important currentness warning: portions of the website remain technically stale relative to BitcoinII Core `v31.1.0`. In particular, the public RPC reference is still v29-oriented and the homepage still contains pre-ShockWave 2016-block difficulty-retarget wording. Project-controlled does not mean every technical statement is current.
+The current homepage now describes ShockWave per-block difficulty from height 57,750 and links Core v31.1.0. Its [v29 RPC reference](https://bitcoin-ii.org/bitcoinii-corerpc-commands-v29.html) is historical/version-scoped, not the v31 authority. The project also identifies [thebitcoinii.org](https://thebitcoinii.org/) as a mirror. Project-controlled does not mean every technical statement is current.
 
 ## BitcoinII Core repository
 
@@ -29,24 +33,20 @@ Important currentness warning: portions of the website remain technically stale 
 **Type:** Source code / releases / issue tracker  
 **URL:** https://github.com/Bitcoin-II/BitcoinII-Core  
 **Current release baseline:** `v31.1.0`  
-**Last checked:** 2026-09-12
+**Latest release metadata checked:** 2027-01-01
 
 For protocol and implementation facts, MoreBC2 prefers release-pinned source over older prose descriptions.
 
 Release provenance and authentication limits are tracked separately under [Releases](../releases/README.md).
 
-## Official BitcoinII Explorer and API documentation
+## Project-linked explorer resources
 
-**Status:** Active, dated check  
-**Official:** Yes — explorer identifies itself as the Official BitcoinII Explorer  
-**Type:** Explorer / node/network tools / public API documentation  
-**URL:** https://bitcoinii.ddns.net/explorer/  
-**API docs:** https://bitcoinii.ddns.net/explorer/api/docs  
-**Last checked:** 2026-09-12
+**Status:** Current project links and frontend pages observed 2027-01-01  
+**Primary project link:** https://explorer.bitcoin-ii.org/  
+**Project-linked fallback:** https://bc2mempool.com/  
+**Prior distinct explorer:** https://bitcoinii.ddns.net/explorer/ — September 2026 evidence only; January reachability not established.
 
-The explorer exposes block, transaction, mempool, mining, supply, UTXO-statistics, peer, node-details, and API tooling. Current MoreBC2 endpoint behavior is recorded in [Public infrastructure smoke test — 2026-09-11](../verification/public-infrastructure-smoke-test-2026-09-11.md).
-
-The explorer/API is useful for observation and cross-checking but should not replace an operator's own node for critical custody workflows.
+See [Explorers](explorers.md) and the [September infrastructure smoke test](../verification/public-infrastructure-smoke-test-2026-09-11.md). Frontend visibility does not establish live API or Electrum behavior, synchronized tips, or independent nodes.
 
 ## BitcoinII node map
 
@@ -66,7 +66,7 @@ The current BitcoinII website links a Node Map as a network resource. MoreBC2 sh
 **URL:** https://miningpoolstats.stream/bitcoinii  
 **Last checked:** 2026-09-12
 
-The BitcoinII project website currently directs miners to MiningPoolStats to view available pools.
+The [BitcoinII mining directory](https://bitcoin-ii.org/mine/) provides project-listed pools; MiningPoolStats is an additional discovery resource.
 
 Use it to discover candidate pools, not as proof that a pool is reachable, synchronized, independently operated, or paying correctly. Direct pool evidence belongs in [Mining pools](mining-pools.md).
 
@@ -85,29 +85,29 @@ MoreBC2 has not run or security-audited it. See [Wallets](wallets.md) for the wa
 ## Genesis Wallet
 
 **Status:** Observed early-access community wallet resource  
-**Official:** Conflicting public labels; see Wallets  
+**Official:** Independent as previously described by its repository; no current endorsement established  
 **Type:** Android wallet source / website  
 **Source:** https://github.com/GenesisWalletOrg/GenesisWallet  
 **Website:** https://genesiswallet.org/  
 **Last checked:** 2026-09-12
 
-Genesis Wallet's repository describes it as independent and not affiliated with the BitcoinII Organization, while the BitcoinII project website calls it the official Android wallet. MoreBC2 records that disagreement rather than choosing one label without reconciliation.
+The September 2026 review recorded conflicting labels. The current project wallet page recommends Core instead of third-party mobile wallets; see [Wallets](wallets.md) for current Android and iOS-beta listing evidence.
 
 See [Wallets](wallets.md).
 
 ## Tangem BitcoinII asset page
 
-**Status:** Active information page / BitcoinII network temporarily unsupported  
+**Status:** Prior asset-information page / Native support not established  
 **Official:** Third-party provider  
 **Type:** Asset-information / wallet-integration status  
 **URL:** https://tangem.com/en/cryptocurrencies/bitcoinii/  
 **Last checked:** 2026-09-12
 
-Tangem currently has a BitcoinII (BC2) asset page but states that BitcoinII network support is **temporarily not supported**. Do not treat the presence of the page as evidence that native BC2 storage/signing is currently available.
+Tangem’s September 2026 page described native support as temporarily unavailable. It could not be freshly retrieved in January. Do not treat the presence of the page as evidence that native BC2 storage/signing is currently available.
 
 ## Public community and communication links
 
-The current BitcoinII project website exposes links for:
+The [project community page](https://bitcoin-ii.org/community/index.html) and homepage are the current navigation sources for community links, including community media such as BC2 Radio. The project website exposes links for:
 
 - Discord;
 - GitHub organization;
@@ -132,6 +132,10 @@ Before adding or promoting a resource:
 - move detailed wallet, explorer, API, pool, or exchange claims to the specific ecosystem page.
 
 ## Related pages
+
+- [Community & projects](community-projects.md)
+- [Mining & market analytics](market-data.md)
+- [Directory maintenance](directory-maintenance.md)
 
 - [Ecosystem index](README.md)
 - [Wallets](wallets.md)

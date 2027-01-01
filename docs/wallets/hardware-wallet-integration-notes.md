@@ -7,11 +7,13 @@ description: "BitcoinII (BC2) v31.1.0 notes for Tangem and other hardware-wallet
 **Status:** Reviewed / Integration-readiness summary
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** The project wallet page recommends Core and links Second Chance Digital’s Android and iOS-beta wallets without recommending third-party wallets. MoreBC2 has not tested these mobile wallets or established hardware-wallet compatibility. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Purpose and current status
 
 This page gives wallet and integration engineers a concise, evidence-linked starting point for BitcoinII (BC2). BitcoinII is a native, Bitcoin-derived UTXO network. BitcoinII Core `v31.1.0` is the current MoreBC2 technical baseline.
 
-This is an integration-readiness brief, not a compatibility claim. MoreBC2 has not tested a hardware wallet or external signer with BC2. [Tangem's current public BitcoinII asset page](https://tangem.com/en/cryptocurrencies/bitcoinii/) states that the BitcoinII network is temporarily not supported; nothing on this page implies Tangem support, approval, a relationship, or a planned listing.
+This is an integration-readiness brief, not a compatibility claim. MoreBC2 has not tested a hardware wallet or external signer with BC2. In September 2026, [Tangem's public BitcoinII asset page](https://tangem.com/en/cryptocurrencies/bitcoinii/) stated that the BitcoinII network is temporarily not supported; nothing on this page implies Tangem support, approval, a relationship, or a planned listing.
 
 ## Release and source baseline
 

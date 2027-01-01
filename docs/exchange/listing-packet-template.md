@@ -4,6 +4,8 @@
 **Status:** Draft
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This is a BC2-focused template for preparing an exchange listing or native-asset integration packet.
@@ -108,7 +110,7 @@ Fill this immediately before submission rather than copying an old height:
 
 Current MoreBC2 guidance uses **50 confirmations as a provisional normal-deposit baseline**.
 
-Evidence recorded on 2026-09-12 includes NonKYC and NestEx explicitly using 50 confirmations, while CoinEx uses a materially more aggressive 2/6 staged policy. Biconomy's count was not publicly verified.
+Evidence recorded on 2026-09-12 includes NonKYC and NestEx explicitly using 50 confirmations, while CoinEx used a materially more aggressive 2/6 staged policy before closing. Biconomy's count was not publicly verified.
 
 Packet wording should make clear that:
 
@@ -144,7 +146,7 @@ Recheck these fields before every submission:
 | X/Twitter | [current official link] | The official website currently exposes an X link; verify destination. |
 | Discord | [current official invite] | Verify invite still works. |
 | Telegram | [current official link or N/A] | Do not invent one. |
-| Existing exchanges | CoinEx / NonKYC / NestEx / Biconomy, subject to current recheck | Existing listing does not imply recommendation. |
+| Existing exchanges | NonKYC / NestEx / Biconomy (dated listing evidence; recheck); CoinEx closed | Existing listing does not imply recommendation. |
 | Market data pages | [current URLs] | Verify direct pages and freshness. |
 | Community size snapshot | [values/date/source] | Never inflate or reuse stale counts. |
 

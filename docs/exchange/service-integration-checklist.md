@@ -52,7 +52,7 @@ It is a documentation checklist only. It does not replace technical review, secu
 - [ ] ShockWave per-block difficulty behavior reviewed.
 - [ ] Best-work / cumulative-chainwork behavior reviewed.
 - [ ] Reorganization handling reviewed.
-- [ ] Provisional 50-confirmation normal-deposit baseline reviewed against [current exchange evidence](../verification/exchange-confirmation-evidence-2026-09-12.md).
+- [ ] Provisional 50-confirmation normal-deposit baseline reviewed against [dated exchange evidence](../verification/exchange-confirmation-evidence-2026-09-12.md) and [January currentness review](../verification/ecosystem-currentness-2027-01-01.md).
 - [ ] Operator-specific large/unusual deposit hold policy documented.
 - [ ] Chainwork and tip-health alert thresholds documented.
 - [ ] Explorer/API fallback reviewed.

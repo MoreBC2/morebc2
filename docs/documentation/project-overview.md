@@ -4,6 +4,8 @@
 **Status:** Reviewed / Partial
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** The project homepage, release metadata, and wallet page have been refreshed. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 BitcoinII is a peer-to-peer proof-of-work cryptocurrency network, and BitcoinII Core is the current public reference implementation used to participate in that network.
@@ -67,7 +69,7 @@ MoreBC2 treats those project-controlled links as strong evidence for **project n
 
 The project website remains useful, but portions of its technical prose were still stale relative to `v31.1.0` when rechecked on 2026-09-12.
 
-Examples include older RPC-oriented material and pre-ShockWave 2016-block difficulty wording.
+The January 2027 homepage now describes ShockWave correctly. Older v29 RPC material is version-scoped and must not be used as current v31 authority.
 
 For current consensus/network behavior, use release-pinned source and current MoreBC2 technical pages rather than copying older website text verbatim.
 
@@ -75,7 +77,7 @@ For current consensus/network behavior, use release-pinned source and current Mo
 
 Project-controlled and wallet-project sources can disagree.
 
-A current example is Genesis Wallet: the BitcoinII website calls it the official Android wallet, while the Genesis Wallet repository describes itself as independent and not affiliated with the BitcoinII Organization.
+A historical example from September 2026 is Genesis Wallet: the project website then called it the official Android wallet, while its repository described itself as independent. The current wallet page recommends Core; do not treat the old label as current endorsement.
 
 MoreBC2 records that conflict instead of silently choosing one label.
 

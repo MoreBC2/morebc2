@@ -4,6 +4,8 @@
 **Status:** Draft
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This checklist tracks how ready the current BitcoinII (BC2) documentation package is for exchange and service-provider review.
@@ -146,8 +148,8 @@ See [Deposit monitoring](deposit-monitoring.md) and [Exchange confirmation evide
 | Telegram | Needs verification | Do not invent an official group if one is not project-controlled. |
 | Reddit / community forums | Needs verification | Useful as community evidence only when role/status is described accurately. |
 | Community size snapshot | Missing / not current | Record date/source if an exchange requests it. |
-| Existing exchanges/services | Current-dated observed | CoinEx, NonKYC, NestEx, and Biconomy have direct current evidence at varying levels. |
-| Exchange confirmation evidence | Current-dated observed | CoinEx 2/6; NonKYC 50; NestEx 50; Biconomy count unresolved as of 2026-09-12. |
+| Existing exchanges/services | Dated observations | September evidence for CoinEx (now closed), NonKYC, NestEx, and Biconomy; live service status requires recheck. |
+| Exchange confirmation evidence | Historical observation | CoinEx 2/6 before closure; NonKYC 50; NestEx 50; Biconomy count unresolved as of 2026-09-12. |
 | Market-data aggregators | Needs verification | Recheck immediately before a listing packet. |
 
 ## 10. Submission workflow

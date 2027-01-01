@@ -5,6 +5,8 @@
 **Last reviewed:** 2026-09-12  
 **Current technical baseline:** BitcoinII Core `v31.1.0`
 
+> **2027-01-01 currentness update:** This audit is a historical September 2026 record. The CoinEx exchange ceased operations in December; live service and exchange policy status must be refreshed from the dated currentness record. See [January 2027 ecosystem currentness check](verification/ecosystem-currentness-2027-01-01.md).
+
 ## Assessment
 
 MoreBC2 is now a **public source repository with a deployed documentation site**. The earlier audit state that said the repository was not ready for a visibility change is historical and no longer describes the project.

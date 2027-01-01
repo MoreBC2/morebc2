@@ -4,6 +4,8 @@
 **Status:** Current-dated evidence record
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** Original September 2026 observations below are preserved. CoinEx ceased operations 2026-12-22; confirmation settings at other venues have not been freshly verified. See [January 2027 ecosystem currentness check](ecosystem-currentness-2027-01-01.md).
+
 ## Purpose
 
 This record captures directly observed BitcoinII (BC2) deposit-confirmation settings from current exchange APIs and public exchange infrastructure.

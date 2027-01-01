@@ -4,6 +4,8 @@
 **Status:** Reviewed / Partial  
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** The project wallet page recommends Core and links Second Chance Digital’s Android and iOS-beta wallets without recommending third-party wallets. MoreBC2 has not tested these mobile wallets or established hardware-wallet compatibility. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This section is the user-facing starting point for BitcoinII (BC2) wallet documentation.
@@ -70,7 +72,7 @@ Current evidence does **not** establish general wallet compatibility for:
 - Komodo Wallet;
 - general-purpose Bitcoin hardware wallets or external signers.
 
-Tangem currently recognizes BC2 as an asset but states that the BitcoinII network is temporarily unsupported. That should not be presented as working native wallet support.
+In September 2026 Tangem recognized BC2 as an asset but reported native network support unavailable; January support status could not be freshly verified. That should not be presented as working native wallet support.
 
 ## Source-backed anchors
 

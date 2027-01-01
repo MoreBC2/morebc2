@@ -2,7 +2,9 @@
 
 **Category:** Documentation
 **Status:** Reviewed / Time-sensitive directory
-**Last reviewed:** 2026-09-12
+**Last reviewed:** 2027-01-01
+
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
 
 ## Summary
 
@@ -14,6 +16,10 @@ Current API behavior belongs in [API documentation](../api/README.md), live serv
 
 ## Current pages
 
+Discover independent software, services and community creations in [Community & projects](community-projects.md). Use [Mining & market analytics](market-data.md) for calculators and data providers.
+
+- [Community & projects](community-projects.md)
+- [Mining & market analytics](market-data.md)
 - [Wallets](wallets.md)
 - [Explorers](explorers.md)
 - [APIs](apis.md)
@@ -21,16 +27,16 @@ Current API behavior belongs in [API documentation](../api/README.md), live serv
 - [Exchanges](exchanges.md)
 - [Resources](resources.md)
 
-## Ecosystem audit — 2026-09-12
+## Ecosystem audit — September 2026 with January 2027 updates
 
 | Page | Audit state | Current note |
 |---|---|---|
 | `README.md` | Refreshed | Removed stale planning language and synchronized section-wide evidence rules. |
-| `wallets.md` | Refreshed | Updated for BitcoinII Core `v31.1.0`, current wallet projects, Tangem's unsupported status, and unresolved official-label conflicts. |
-| `explorers.md` | Reviewed / current | September 11 direct explorer/API checks remain the current dated evidence. |
-| `apis.md` | Reviewed / current | September 11 public API/WebSocket/Electrum observations remain current and properly bounded. |
-| `mining-pools.md` | Refreshed | Added current direct public observations for 1Miner.Net, CapsPool, and BCMonster; retained MiningPoolStats as an aggregator. |
-| `exchanges.md` | Reviewed / current | September 12 CoinEx, NonKYC, NestEx, and Biconomy evidence remains current. |
+| `wallets.md` | Refreshed | Core release metadata refreshed; Android and iOS beta listings observed; hardware support not established and historical Genesis label conflict retained. |
+| `explorers.md` | Reviewed / current | January project links refreshed; September protocol-level checks remain historical. |
+| `apis.md` | Reviewed / dated evidence | September public API/WebSocket/Electrum observations remain historical; runtime/service rechecks pending. |
+| `mining-pools.md` | Refreshed | September configuration evidence retained; January project pool directory and operator guide rechecked. |
+| `exchanges.md` | Reviewed / dated evidence | September 12 policy evidence retained as historical; January update distinguishes current listings and closure. |
 | `resources.md` | Refreshed | Replaced the empty framework with a dated directory of current project and ecosystem resources. |
 
 A page can remain **Draft** or **Partial** after review. Those labels describe evidence maturity, not whether the page was skipped.
@@ -83,9 +89,9 @@ Avoid broad `Verified` labels for third-party ecosystem services unless the veri
 - Public APIs are useful for observation and cross-checking but should not replace an operator's own node for critical custody workflows.
 - Release/download links must remain bounded by the current release-authentication evidence.
 
-## Future additions
+## Adding and maintaining listings
 
-Separate pages for community projects, merchants, mining software, or libraries should be created only when there is enough directly checked material to justify maintaining a dedicated time-sensitive directory. Until then, relevant entries can live in [Resources](resources.md) or the most specific existing ecosystem page.
+Use the [directory maintenance rules](directory-maintenance.md) and [dated discovery review](../verification/ecosystem-discovery-review-2027-01-01.md). Community projects now have a dedicated page. Merchants awaiting BC2-specific payment evidence are research leads, not active merchant recommendations.
 
 ## Related pages
 

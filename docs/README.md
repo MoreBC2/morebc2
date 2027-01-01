@@ -56,7 +56,7 @@ Current runtime evidence also includes bounded Windows v31 node/RPC testing and 
 - [API](api/README.md) — public REST/WebSocket/Electrum surfaces and evidence boundaries.
 - [Infrastructure](infrastructure/README.md) — observed public service roles/status policy.
 - [Compatibility](compatibility/README.md) — RPC/REST/Electrum/wallet/integration compatibility boundaries.
-- [Ecosystem](ecosystem/README.md) — wallets, explorers, pools, exchanges, APIs, and resources.
+- [Ecosystem](ecosystem/README.md) — community projects, wallets, explorers, pools, exchanges, analytics, and resources.
 - [Exchange](exchange/README.md) — service-provider integration and provisional settlement guidance.
 - [Encyclopedia](encyclopedia/README.md) — concept explainers synchronized to current v31 evidence.
 - [Research](research/README.md) — empirical/comparative questions not yet mature enough for documentation.

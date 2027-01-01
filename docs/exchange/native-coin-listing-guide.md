@@ -4,6 +4,8 @@
 **Status:** Draft
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This page explains how exchange listing work differs for a native blockchain coin such as BitcoinII (BC2), compared with a token issued on another chain.
@@ -29,7 +31,7 @@ For BC2, v31-era integration also needs awareness of ShockWave per-block difficu
 
 ## BC2 already has native-exchange integration precedent
 
-BC2 is not starting from zero. Current-dated MoreBC2 evidence records existing listings on CoinEx, NonKYC, NestEx, and Biconomy.
+BC2 is not starting from zero. September 2026 MoreBC2 evidence records listings at CoinEx (now closed), NonKYC, NestEx, and Biconomy.
 
 Operational evidence differs by venue:
 

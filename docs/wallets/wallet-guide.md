@@ -7,6 +7,8 @@ description: "Evidence-backed BitcoinII (BC2) wallet guide for Core v31.1.0, PSB
 **Status:** Reviewed / Partial  
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** The project wallet page recommends Core and links Second Chance Digital’s Android and iOS-beta wallets without recommending third-party wallets. MoreBC2 has not tested these mobile wallets or established hardware-wallet compatibility. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This page is the starting point for BitcoinII (also written Bitcoin II or Bitcoin-II) wallet documentation. For hardware and external-signer evaluation, use the [BitcoinII hardware-wallet integration notes](hardware-wallet-integration-notes.md).
@@ -239,7 +241,7 @@ Current MoreBC2 evidence does not establish safe transaction/recovery compatibil
 - general-purpose Bitcoin hardware wallets;
 - external-signing workflows.
 
-Tangem currently exposes BC2 asset information but states that native BitcoinII network support is temporarily unsupported. MoreBC2 therefore does not present Tangem as a currently working native BC2 wallet.
+In September 2026 Tangem exposed BC2 asset information but reported native network support unavailable; January support status could not be freshly verified. MoreBC2 therefore does not present Tangem as a currently working native BC2 wallet.
 
 Read-only Electrum server reachability also does not prove wallet compatibility, fee correctness, history correctness, signing correctness, replay-protection support, or broadcast compatibility.
 

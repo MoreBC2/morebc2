@@ -4,6 +4,8 @@
 **Status:** Draft
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This page tracks common reasons a native blockchain coin may be rejected, delayed, or deprioritized by an exchange.
@@ -182,7 +184,7 @@ Several earlier BC2 blockers have materially improved:
 - **Current node/RPC behavior:** an isolated Windows v31.1.0 node/RPC workflow has current-dated runtime evidence.
 - **PSBT transaction path:** an isolated v31.1.0 regtest PSBT workflow has current-dated runtime evidence.
 - **Confirmation guidance:** MoreBC2 now has an evidence-backed provisional 50-confirmation normal-deposit baseline with chainwork/risk caveats.
-- **Existing exchange precedent:** current direct evidence exists for CoinEx, NonKYC, NestEx, and Biconomy.
+- **Existing exchange precedent:** dated direct evidence exists for earlier integrations at CoinEx (now closed), NonKYC, NestEx, and Biconomy.
 
 Important remaining gaps include:
 

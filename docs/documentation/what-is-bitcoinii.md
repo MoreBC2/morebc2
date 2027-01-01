@@ -7,6 +7,8 @@ description: "A current, evidence-backed introduction to BitcoinII (Bitcoin II /
 **Status:** Reviewed / Partial
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** The project wallet page recommends Core and links Second Chance Digital’s Android and iOS-beta wallets without recommending third-party wallets. MoreBC2 has not tested these mobile wallets or established hardware-wallet compatibility. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 BitcoinII (BC2) is a peer-to-peer proof-of-work cryptocurrency network. BitcoinII Core is the current public reference implementation used to connect to the network, validate blocks and transactions, and optionally provide wallet and graphical-interface functionality.
@@ -85,9 +87,9 @@ That regtest test had zero peers and did not broadcast to the public BitcoinII n
 
 BitcoinII Core wallet functionality now has meaningful bounded runtime evidence, but MoreBC2 does **not** infer compatibility for third-party wallets or hardware/external signers from that alone.
 
-Current wallet evidence includes separate observations for Genesis Wallet, a Google Play BC2 wallet, `Bitcoin-II/wallet-bc2`, and Tangem's current BitcoinII asset page. Their support, security, and official-status claims differ and should be read in the dedicated wallet sections.
+Current wallet evidence includes separate observations for Genesis Wallet, Second Chance Digital’s Android wallet and iOS beta, `Bitcoin-II/wallet-bc2`, and dated Tangem asset-page evidence. Their support, security, and official-status claims differ and should be read in the dedicated wallet sections.
 
-Tangem's current public BitcoinII asset page states that the BitcoinII network is temporarily unsupported, so it should not be presented as working native BC2 support today.
+Tangem’s September 2026 asset page reported BitcoinII network support unavailable; January support status could not be freshly verified, so native support remains unestablished.
 
 ## Explorer and public-service boundary
 
@@ -95,10 +97,10 @@ Current public explorer/API/Electrum observations exist, but public-service reac
 
 MoreBC2 distinguishes:
 
-- the Official BitcoinII Explorer;
+- the project-linked explorer at `explorer.bitcoin-ii.org` and the historically self-identified official DDNS explorer (current reachability unverified);
 - the project-linked but independently operated `explorer.bitcoin-ii.org`;
 - supplemental Mempool-style services such as `bc2mempool.com` and `bc2.live`;
-- the current Electrum service at `infra1.bitcoin-ii.org`.
+- the Electrum service at `infra1.bitcoin-ii.org` observed in September 2026, pending a new transport/TLS check.
 
 A valid public transaction-broadcast path has not yet been established by MoreBC2.
 

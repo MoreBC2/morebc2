@@ -9,6 +9,8 @@ MoreBC2 is **not** the official BitcoinII website, reference implementation, rel
 
 > MoreBC2 is not the source of truth. It is a map to the source of truth.
 
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](docs/verification/ecosystem-currentness-2027-01-01.md).
+
 ## Current BitcoinII baseline
 
 Current-facing technical documentation targets **BitcoinII Core `v31.1.0`**, published on 2026-08-29.
@@ -43,7 +45,7 @@ See the [verification evidence index](docs/verification/verification-index.md), 
 
 ## Exchange guidance
 
-Current direct exchange observations show materially different BC2 risk policies. NonKYC and NestEx each expose a 50-confirmation setting, while CoinEx exposes `2` safe / `6` exchange-defined `irreversible` confirmations.
+September 2026 direct exchange observations showed materially different BC2 risk policies. NonKYC and NestEx each reported 50 confirmations; CoinEx reported `2` safe / `6` exchange-defined `irreversible` confirmations before ceasing operations on 2026-12-22.
 
 MoreBC2 therefore currently uses **50 confirmations as a provisional normal-deposit baseline** in its exchange-integration documentation. That is MoreBC2 operational guidance, not a BitcoinII consensus rule, maintainer mandate, or mathematical-finality guarantee.
 

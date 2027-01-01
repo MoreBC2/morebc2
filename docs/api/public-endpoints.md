@@ -4,15 +4,17 @@
 **Status:** Draft / Evidence-linked directory
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** The project homepage now links explorer.bitcoin-ii.org and bc2mempool.com as primary and fallback explorer links. Frontend pages for these and bc2.live were observed; the older DDNS explorer was not reachable through the review method. September 2026 API, WebSocket and Electrum checks (including TLS certificate observations) are historical; current protocol service and certificate status have not been re-tested. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This page lists public BitcoinII / BC2 infrastructure relevant to wallets, exchanges, explorers, and service providers.
 
 Current service classification:
 
-- **Official BitcoinII Explorer:** `https://bitcoinii.ddns.net/explorer/`
+- **Historical self-identified official explorer (September evidence only):** `https://bitcoinii.ddns.net/explorer/`
 - **Project-linked, independently operated explorer:** `https://explorer.bitcoin-ii.org`
-- **Supplemental public services:** `https://bc2mempool.com` and `https://bc2.live`
+- **Project-linked fallback and supplemental public service:** `https://bc2mempool.com` and `https://bc2.live`, respectively
 
 The newest protocol-level evidence is [Public infrastructure smoke test — 2026-09-11](../verification/public-infrastructure-smoke-test-2026-09-11.md).
 
@@ -20,7 +22,7 @@ A dated successful check does not establish permanent uptime, backend independen
 
 ## Explorer and REST
 
-| Endpoint | Classification | Purpose | Current status | Last checked | Known limitations |
+| Endpoint | Classification | Purpose | Status at dated check | Last checked | Known limitations |
 |---|---|---|---|---|---|
 | `https://bitcoinii.ddns.net/explorer/` | **Official BitcoinII Explorer** | Primary designated explorer with its own public API surface | Reachable; tip/API/blockchain/mining/mempool/block routes directly observed | 2026-09-11 | No SLA implied. Some documented/likely routes are disabled or unavailable; see dated record. |
 | `https://explorer.bitcoin-ii.org` | **Project-linked, independently operated explorer** | Mempool-style explorer/API hosted under the BitcoinII domain | Reachable; REST, WebSocket, and invalid-broadcast rejection directly observed | 2026-09-11 | Service identifies itself as independently run/community-funded with CapsPool.io infrastructure. Backend independence from other Mempool-style hosts is not established. |
@@ -41,7 +43,7 @@ The Official BitcoinII Explorer exposes a materially different API shape from th
 
 Those similarities do **not** prove that the three Mempool-style hostnames share one literal backend, but they also do not establish independent redundancy. Do not count them as three independent node/API providers without separate operator/backend evidence.
 
-## Official BitcoinII Explorer API
+## Historical DDNS explorer API (September 2026)
 
 Base:
 
@@ -104,7 +106,7 @@ The following route family was directly observed working on `bc2mempool.com`, `e
 
 ## WebSocket
 
-| Endpoint | Current status | Last checked | Evidence source | Known limitations |
+| Endpoint | Status at dated check | Last checked | Evidence source | Known limitations |
 |---|---|---|---|---|
 | `wss://bc2mempool.com/api/v1/ws` | Connected; `init` request returned explorer-state data | 2026-09-11 | [Public infrastructure smoke test](../verification/public-infrastructure-smoke-test-2026-09-11.md) | Full schema, reconnect behavior, and long sessions not verified. |
 | `wss://explorer.bitcoin-ii.org/api/v1/ws` | Connected; `init` request returned explorer-state data | 2026-09-11 | [Public infrastructure smoke test](../verification/public-infrastructure-smoke-test-2026-09-11.md) | Backend independence from other Mempool-style services not established. |
@@ -122,7 +124,7 @@ This proves route existence/rejection behavior only. MoreBC2 has **not** tested 
 
 ## Electrum
 
-| Endpoint | Current status | Last checked | Evidence source | Known limitations |
+| Endpoint | Status at dated check | Last checked | Evidence source | Known limitations |
 |---|---|---|---|---|
 | `tcp://infra1.bitcoin-ii.org:50008` | Read-only `server.version` succeeded; ElectrumX `1.18.0`, protocol `1.4` | 2026-09-11 | [Public infrastructure smoke test](../verification/public-infrastructure-smoke-test-2026-09-11.md) | Wallet compatibility and spending behavior not established. |
 | `ssl://infra1.bitcoin-ii.org:50009` | TLS 1.3 connection and hostname validation succeeded; `server.version` returned ElectrumX `1.18.0`, protocol `1.4` | 2026-09-11 | [Public infrastructure smoke test](../verification/public-infrastructure-smoke-test-2026-09-11.md) | Wallet compatibility and Electrum broadcast behavior not established. |
@@ -132,7 +134,7 @@ This proves route existence/rejection behavior only. MoreBC2 has **not** tested 
 
 Local RPC is not a public endpoint. The entry below is retained as historical MoreBC2 evidence and must not be confused with the v31.1.0 documented default.
 
-| Endpoint | Purpose | Current status | Last checked | Evidence source | Known limitations |
+| Endpoint | Purpose | Status at dated check | Last checked | Evidence source | Known limitations |
 |---|---|---|---|---|---|
 | `127.0.0.1:8337` | Historical configured BitcoinII Core v29.1.0 JSON-RPC endpoint | Locally tested with cookie authentication | 2026-07-10 | [Local node inspection](../verification/local-node-inspection-2026-07-10.md), [RPC smoke test](../verification/read-only-rpc-smoke-test-2026-07-10.md) | This was a configured v29.1.0 Windows environment. BitcoinII Core v31.1.0 documents mainnet RPC port `8332` as its default. |
 

@@ -2,13 +2,30 @@
 
 **Category:** Ecosystem
 **Status:** Reviewed / Partial
-**Last reviewed:** 2026-09-12
+**Last reviewed:** 2027-01-01
+
+> **2027-01-01 currentness update:** January review added the project-listed Second Chance Digital pool and CapsPool guide, retained September settings as dated evidence, and identified Kryptex’s announced closure. No miner or payout testing was performed. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
 
 ## Summary
 
 This page tracks currently observable BitcoinII (BC2) mining-pool resources.
 
 A public pool page, API, or stratum configuration does not prove payout reliability, solvency, block-template correctness, share accounting, DDoS resilience, or long-term uptime. Current entries are dated observations, not endorsements.
+
+## Current project pool directory
+
+The [BitcoinII mining page](https://bitcoin-ii.org/mine/) lists pool candidates, including CapsPool, Second Chance Digital, 1Miner, Letsmine, Mining-Dutch, MolePool, NitroPool, SneakAttack, SoloFury and SoloHash. Project listing is not proof of current connectivity or payouts.
+
+### Second Chance Digital
+
+**Status:** Project-listed pool; public dashboard observed  
+**Modes advertised by project directory:** SOLO and PPLNS  
+**Fee advertised (directory last checked 2026-11-11):** 1%  
+**Connection ports advertised:** 4444 (SOLO), 4445 (PPLNS)  
+**Sources:** [Project pool directory](https://bitcoin-ii.org/mine/), [operator site](https://2ndchancedigital.com/), [pool dashboard](https://2ndchancedigital.com/dashboard.html?ui=43)  
+**Last checked:** 2027-01-01 (listing / dashboard only)
+
+No share acceptance, connection, payout or block validation test was performed in this review. Confirm settings directly with the operator before configuring a miner.
 
 ## 1Miner.Net
 
@@ -32,7 +49,7 @@ Observed BC2 SOLO connection family:
 - `eu1.1miner.net:4431` through `:4434`
 - `sgp.1miner.net:4431` through `:4434`
 
-The public status/connect pages showed the US-TX endpoint operational while EU-FR and SGP were reported unreachable during the dated check window. Treat regional availability as time-sensitive.
+The September 2026 public status/connect pages showed the US-TX endpoint operational while EU-FR and SGP were reported unreachable during the dated check window. Treat regional availability as time-sensitive.
 
 The pool pages also advertise NiceHash/MiningRigRentals compatibility. MoreBC2 did not test rental-service connectivity, share acceptance, payouts, or block attribution in this audit.
 
@@ -50,7 +67,7 @@ Sources:
 **Algorithm:** SHA-256 / SHA-256d  
 **Last checked:** 2026-09-12
 
-The public CapsPool page currently exposes BC2 mining configuration including:
+The September CapsPool page exposed BC2 mining configuration including:
 
 - SOLO pool, `1%` fee;
 - PPS pool, `1%` fee with hourly payout language;
@@ -64,9 +81,12 @@ The page also displays BC2 network/pool statistics and recent-block areas.
 
 MoreBC2 did not independently connect a miner, submit shares, verify PPS accounting, verify payout timing, or validate every advertised stratum endpoint in this audit.
 
+The [current operator mining guide](https://capspool.io/guides/how-to-mine-bc2/) advertises paired SOLO/PPS ports for small miners (3337/3338), ASICs (3333/3335), and high-hashrate miners (4334/4336). Review the guide and [operator homepage](https://capspool.io/) before configuring; settings and payout claims are not independently tested.
+
 Source:
 
 - https://capspool.io/
+- https://capspool.io/guides/how-to-mine-bc2/
 
 ## BCMonster
 
@@ -101,15 +121,44 @@ The BitcoinII project website currently links MiningPoolStats as the place to vi
 
 It is an aggregator, not evidence that every listed pool is reachable, synced, paying correctly, or independently operated. Pool-specific claims should be checked against the pool itself.
 
+## Additional public BC2 pool listings
+
+Review date: 2027-01-01. Each linked operator page names BitcoinII or BC2. These are observations of listings or documentation only. No stratum, recent-block, template, payout or chain-identity comparison was performed. Check current operator instructions; no fee or port promises are copied into this table.
+
+| Pool | Public evidence |
+|---|---|
+| [LetsMine](https://letsmine.it/) | BC2 coin and recent-block display observed; project-listed. |
+| [Mining-Dutch](https://www.mining-dutch.nl/pools/bitcoinii.php) | Dedicated BC2 mining guide observed; project-listed. |
+| [SneakAttack](https://sneakattack.se/) | BC2 solo configuration page observed; project-listed. |
+| [SoloFury](https://solofury.com/) | Operator lists BitcoinII; project-listed. |
+| [BCMonster](https://bcmonster.com/bitcoin-ii-bc2-mining-pool.html) | Dedicated BC2 operator guide observed; see detailed dated evidence above. |
+| [SoloPool.eu](https://solopool.eu/bc2) | Dedicated BC2 pool page observed. |
+| [SoloPool.org](https://bc2.solopool.org/help) | Indexed operator BC2 configuration/help; direct retrieval showed only a cookie notice. |
+| [Hash-Hut](https://hash-hut.net/mining/bitcoin-ii) | Dedicated BC2 pool page observed. |
+| [PowerHash](https://powerhash.org/bc2) | Dedicated BC2 solo pool page observed. |
+| [Hash'n'Omletz](https://hashnomletz.com/connect) | BC2 connection instructions observed. |
+| [BTCB2 Pools](https://btcb2pools.com/coins/bc2/) | Dedicated BC2 page advertising SOLO and PPLNS. |
+| [Blackshirt Pool](https://www.blkshirtpool.com/bc2/connect.html) | Dedicated BC2 connection page observed. |
+
+MolePool, NitroPool and SoloHash are project-listed; the fresh public check did not yield readable BC2 operator pages. They remain candidates, rather than independently qualified active pools. SoloPool.eu and SoloPool.org are distinct websites; do not infer independent backends from domains. Other leads including JellyFC Pool need additional direct evidence before inclusion as a current listing.
+
+See [mining analytics and monitoring](market-data.md) and the [dated discovery review](../verification/ecosystem-discovery-review-2027-01-01.md).
+
+## Historical or retired pools
+
+Recent indexed text of [Kryptex’s BC2 mining notice](https://pool.kryptex.com/en/articles/bitcoin2-bc2-mining-en) announced its BC2 pool shutdown effective 2026-09-18. Do not list it as an active BC2 pool based on older setup guides.
+
+[CWI-MKPool](https://mkpool.com/) states the previous mining service closed on 2026-10-30. Its successor does not establish BC2 support. Do not list the retired service as an active BC2 pool.
+
 ## Other historical/current candidates
 
 Older BitcoinII announcements and public ecosystem material mention additional pools, including MinorPool, Coin-Miners, Zpool, Crypto-Éire, AxeHub, and others. The current official explorer has also attributed recent blocks to multiple pool labels.
 
 Those references are useful discovery evidence but are not enough by themselves for MoreBC2 to publish full connection/payout details. Add detailed entries only after a direct current pool check.
 
-## What this audit establishes
+## What the September audit established
 
-As of 2026-09-12, MoreBC2 can support these narrow statements:
+The 2026-09-12 review established these narrow observations:
 
 - 1Miner.Net publishes current BC2 PPLNS and SOLO configuration pages.
 - CapsPool publishes current BC2 SOLO and PPS configuration.
