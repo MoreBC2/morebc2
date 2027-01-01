@@ -7,6 +7,8 @@ description: "Current BitcoinII (BC2) explorer, API, WebSocket, and Electrum res
 **Status:** Reviewed / Time-sensitive
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** The project homepage now links explorer.bitcoin-ii.org and bc2mempool.com as primary and fallback explorer links. Frontend pages for these and bc2.live were observed; the older DDNS explorer was not reachable through the review method. September 2026 API, WebSocket and Electrum checks (including TLS certificate observations) are historical; current protocol service and certificate status have not been re-tested. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 Block explorers help users inspect BitcoinII (BC2) blocks, transactions, addresses, mempool state, and network statistics.
@@ -15,11 +17,11 @@ This page records the current BitcoinII explorer hierarchy and the evidence boun
 
 For route-level API behavior, see [Public endpoints](../api/public-endpoints.md). For Electrum details, see [Electrum](../api/electrum.md). For service role/status wording, see [Infrastructure](../infrastructure/README.md). The canonical dated evidence is [Public infrastructure smoke test — 2026-09-11](../verification/public-infrastructure-smoke-test-2026-09-11.md).
 
-## Current explorer hierarchy
+## Explorer roles and dated evidence
 
-| Service | Current role | Evidence class | Last directly checked |
+| Service | Role / observation | Evidence class | Last directly checked |
 |---|---|---|---|
-| `https://bitcoinii.ddns.net/explorer/` | **Official BitcoinII Explorer** | Direct explorer/API check | 2026-09-11 |
+| `https://bitcoinii.ddns.net/explorer/` | Historical self-identified official explorer; current reachability unverified | Direct explorer/API check | 2026-09-11 |
 | `https://explorer.bitcoin-ii.org` | Project-linked hostname; independently run/community-funded according to the service presentation; CapsPool.io infrastructure identified in the footer | Direct explorer/API/WebSocket check | 2026-09-11 |
 | `https://bc2mempool.com` | Supplemental public explorer/API service | Direct explorer/API/WebSocket check | 2026-09-11 |
 | `https://bc2.live` | Supplemental public explorer/frontend | Direct explorer/API/WebSocket check | 2026-09-11 |
@@ -28,7 +30,7 @@ Project linkage by hostname must not be rewritten as project operation unless st
 
 ## Official BitcoinII Explorer
 
-The Official BitcoinII Explorer exposes a materially different public API shape from the three Mempool-style services. During the September smoke test it reported API version `2.0.0`.
+The historical DDNS explorer exposed a materially different public API shape from the three Mempool-style services. During the September smoke test it reported API version `2.0.0`.
 
 Directly observed working areas included:
 
@@ -87,7 +89,7 @@ This is useful point-in-time agreement. It is not proof of permanent synchroniza
 
 ## Independence and redundancy caution
 
-The Official BitcoinII Explorer presents a materially different API surface and server behavior from the Mempool-style services.
+The historical DDNS explorer presented a materially different API surface and server behavior from the Mempool-style services.
 
 By contrast, `explorer.bitcoin-ii.org`, `bc2mempool.com`, and `bc2.live` showed closely aligned routes, response schemas, fee/mempool values, block data, WebSocket behavior, and malformed-broadcast rejection behavior.
 

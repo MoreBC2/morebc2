@@ -4,6 +4,8 @@
 **Status:** Draft
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This page is a draft framework for BitcoinII (BC2) deposit monitoring for exchanges and service providers.
@@ -38,9 +40,9 @@ These anchors inform service policy, but none of them defines a mandatory exchan
 
 ## Provisional confirmation policy
 
-Current direct exchange evidence recorded on 2026-09-12 shows:
+Historical direct exchange evidence recorded on 2026-09-12 shows:
 
-- CoinEx: `safe_confirmations = 2`, `irreversible_confirmations = 6`.
+- CoinEx (historical; closed): `safe_confirmations = 2`, `irreversible_confirmations = 6`.
 - NonKYC: `confirmsRequired = 50`; a separate `securityConfirmsRequired = 20` field exists but its public semantics were not established.
 - NestEx: the BC2 backend record explicitly reports `conf = 50`.
 - Biconomy: BC2 is listed, but its current BC2 confirmation count is not publicly exposed.

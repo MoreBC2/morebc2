@@ -4,13 +4,15 @@
 **Status:** Draft
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This section is for centralized exchanges, swap services, wallets, explorers, payment processors, and other infrastructure providers that want to integrate BitcoinII (BC2).
 
 The goal is to provide a source-backed technical package while keeping exchange policy, public-service observations, and unresolved operational work clearly separated.
 
-The section now includes current v31.1.0 runtime evidence, a current-dated exchange confirmation evidence record, a **provisional 50-confirmation normal-deposit baseline**, and refreshed listing/readiness material.
+The section now includes current v31.1.0 runtime evidence, a dated exchange confirmation evidence record, a **provisional 50-confirmation normal-deposit baseline**, and refreshed listing/readiness material.
 
 That baseline is MoreBC2 operational guidance, not a BitcoinII consensus rule or maintainer mandate.
 
@@ -22,7 +24,7 @@ Every page in `docs/exchange/` was reviewed against the current v31.1.0 document
 
 | Page | Audit state | Current note |
 |---|---|---|
-| [Deposit monitoring](deposit-monitoring.md) | Reviewed / current draft | Current confirmation evidence and provisional 50-confirmation baseline are integrated; chainwork calculation examples and production reorg procedures remain open. |
+| [Deposit monitoring](deposit-monitoring.md) | Reviewed / current draft | September confirmation observations and provisional 50-confirmation baseline are integrated; chainwork calculation examples and production reorg procedures remain open. |
 | [Exchange listing target matrix](exchange-listing-targets.md) | Refreshed 2026-09-12 | Existing BC2 venues are separated from prospective targets; StakeCube/SafeTrade and current applicant-authority requirements were added; TradeOgre/Exbitron were removed from consideration. |
 | [Exchange readiness checklist](exchange-readiness-checklist.md) | Refreshed 2026-09-12 | Stale generic `Draft` / `Needs verification` statuses were replaced with source-confirmed, current-dated tested/observed, provisional, and genuinely unresolved states. |
 | [Exchange integration package](integration-package.md) | Reviewed / current draft | Current v31 source/runtime, release, replay, explorer, and confirmation-policy evidence is represented; production custody/contact/release-authentication gaps remain visible. |
@@ -61,7 +63,7 @@ A reviewed page can remain **Draft**. “Draft” means unresolved production or
 
 Direct exchange evidence recorded on 2026-09-12 shows:
 
-- CoinEx: `2` safe confirmations / `6` exchange-defined `irreversible` confirmations.
+- CoinEx (historical; closed): `2` safe confirmations / `6` exchange-defined `irreversible` confirmations.
 - NonKYC: `50` required confirmations.
 - NestEx: explicit BC2 backend setting `conf = 50`.
 - Biconomy: BC2 listing confirmed, but current confirmation count and withdrawal availability are not publicly verified.

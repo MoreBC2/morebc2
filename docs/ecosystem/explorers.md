@@ -4,6 +4,8 @@
 **Status:** Reviewed / Time-sensitive
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** The project homepage now links explorer.bitcoin-ii.org and bc2mempool.com as primary and fallback explorer links. Frontend pages for these and bc2.live were observed; the older DDNS explorer was not reachable through the review method. September 2026 API, WebSocket and Electrum checks (including TLS certificate observations) are historical; current protocol service and certificate status have not been re-tested. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This page tracks BitcoinII (BC2) block explorers and the evidence currently available for their public interfaces.
@@ -12,12 +14,12 @@ Explorer links should be checked directly before they are represented as active.
 
 Public explorers are useful for observation, support, and cross-checking, but none should be treated as the sole source of truth for exchange/custody operations without independent node infrastructure and an explicit reliability model.
 
-## Current checked explorers
+## Explorer observations
 
 ### Official BitcoinII Explorer
 
-**Status:** Active, dated check  
-**Official:** Yes — page explicitly identifies itself as the Official BitcoinII Explorer  
+**Status:** September 2026 observation; January reachability unverified  
+**Official:** Historically self-identified as Official BitcoinII Explorer  
 **URL:** `https://bitcoinii.ddns.net/explorer/`  
 **Observed capabilities:** Blocks / transactions / addresses / distinct public API / mempool / mining / supply / UTXO statistics / halving data  
 **Last checked:** 2026-09-11
@@ -116,7 +118,7 @@ This establishes point-in-time agreement only. It does not establish permanent s
 
 ## Redundancy interpretation
 
-The Official BitcoinII Explorer exposes a materially different API shape and server behavior from the three Mempool-style services.
+The historical DDNS explorer exposed a materially different API shape and server behavior from the three Mempool-style services.
 
 `explorer.bitcoin-ii.org`, `bc2mempool.com`, and `bc2.live` showed closely aligned routes, schemas, mempool/fee values, block data, WebSocket behavior, and invalid-broadcast rejection behavior.
 

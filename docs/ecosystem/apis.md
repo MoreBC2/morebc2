@@ -4,6 +4,8 @@
 **Status:** Reviewed / Time-sensitive
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** The project homepage now links explorer.bitcoin-ii.org and bc2mempool.com as primary and fallback explorer links. Frontend pages for these and bc2.live were observed; the older DDNS explorer was not reachable through the review method. September 2026 API, WebSocket and Electrum checks (including TLS certificate observations) are historical; current protocol service and certificate status have not been re-tested. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This page tracks BitcoinII (BC2) public API resources relevant to explorers, wallets, integrations, and service operators.
@@ -33,7 +35,7 @@ Public service observations should be described with the narrowest supported cla
 
 Project linkage by hostname should not be converted into a claim of project operation without stronger operator evidence.
 
-## Official BitcoinII Explorer API
+## Historical DDNS explorer API (September 2026)
 
 **Base URL:** `https://bitcoinii.ddns.net/explorer/api/`  
 **Authentication:** None observed for checked GET endpoints  

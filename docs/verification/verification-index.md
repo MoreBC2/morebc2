@@ -4,6 +4,8 @@
 **Status:** Reviewed / Partial  
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](ecosystem-currentness-2027-01-01.md).
+
 ## Purpose
 
 This is the canonical current summary of what MoreBC2 has source-reviewed, directly observed, locally exercised, or deliberately left unresolved.
@@ -30,7 +32,7 @@ Evidence is version- and environment-scoped. Historical records are preserved as
 | Public explorers / APIs | Directly observed / dated | 2026-09-11 Official Explorer plus Mempool-style REST/WebSocket checks; compared services agreed on the sampled tip. | Long-term uptime, custody-grade reliability, and backend/operator independence remain unverified. |
 | Electrum | Directly observed / dated | `infra1.bitcoin-ii.org:50008` and TLS `:50009` answered as ElectrumX 1.18.0 / protocol 1.4; TLS hostname validation passed. | Wallet compatibility, history correctness, spending, and Electrum broadcast behavior remain unverified. |
 | Public transaction submission | Route behavior observed | Three Mempool-style `/api/tx` routes rejected deliberately invalid `00` payloads with HTTP 400. Official Explorer candidate routes returned 403. | Successful valid BC2 public broadcast/propagation has not been demonstrated. |
-| Exchange confirmation policy | Directly observed / provisional | CoinEx `2/6`; NonKYC `50`; NestEx BC2 `50`; Biconomy exact count not public. MoreBC2 uses 50 as provisional normal-deposit guidance. | Maintainer/community review, chainwork example, large-value escalation thresholds, reorg statistics, and periodic rechecks remain open. |
+| Exchange confirmation policy | Directly observed / provisional | September 2026: CoinEx `2/6` (now closed); NonKYC `50`; NestEx BC2 `50`; Biconomy exact count not public. MoreBC2 uses 50 as provisional normal-deposit guidance. | Maintainer/community review, chainwork example, large-value escalation thresholds, reorg statistics, and periodic rechecks remain open. |
 | Pool / Stratum evidence | Public configuration observed | Current pool modes/fees/endpoint families documented for 1Miner, CapsPool and other current sources. | End-to-end subscribe/authorize/share acceptance, payout accounting/reliability, and template compatibility remain untested. |
 | Third-party wallet/service compatibility | Partial | Current Core wallet source/runtime evidence and Electrum reachability exist. | External/hardware signer, wallet, and service workflow compatibility remains incomplete. |
 | Documentation architecture | Reviewed current | Documentation, Configuration, Nodes, Releases, API/Explorer, Infrastructure, Wallets, Mining, Developers/Source Atlas, Architecture, Ecosystem, Encyclopedia, and Research were audited against current v31 evidence. | Future release/service drift requires maintenance; Reviewed does not equal universal runtime Verified. |

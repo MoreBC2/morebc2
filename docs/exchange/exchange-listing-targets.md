@@ -4,6 +4,8 @@
 **Status:** Draft
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This page tracks prospective exchange-listing targets for BitcoinII (BC2), with emphasis on native-chain integration rather than generic token-listing volume.
@@ -20,18 +22,20 @@ Some exchanges explicitly require the applicant to be part of the official asset
 
 Where an exchange requires project-team authority, MoreBC2 can prepare technical documentation and a listing packet, but the actual application should be submitted by an authorized project representative or with documented permission.
 
-## Current BC2 venues — reference, not targets
+## BC2 listing history and observed markets — reference, not targets
 
-Current-dated exchange evidence is maintained in [Exchange confirmation evidence — 2026-09-12](../verification/exchange-confirmation-evidence-2026-09-12.md) and [Exchanges](../ecosystem/exchanges.md).
+Historical exchange evidence is maintained in [Exchange confirmation evidence — 2026-09-12](../verification/exchange-confirmation-evidence-2026-09-12.md) and [Exchanges](../ecosystem/exchanges.md).
 
 | Exchange | Current MoreBC2 evidence | Target status |
 |---|---|---|
-| CoinEx | BC2 listing active; public API reported deposits/withdrawals enabled and `2` / `6` staged confirmation settings on 2026-09-12. | Already listed — use as integration-policy reference. |
-| NonKYC | BC2 listing active; public asset API reported deposits/withdrawals active and `confirmsRequired = 50`. | Already listed — use as integration-policy reference. |
-| NestEx | BC2 backend record reported trading, deposits, and withdrawals enabled with `conf = 50`. | Already listed — use as integration-policy reference. |
-| Biconomy | BC2 listing confirmed. Current confirmation count and withdrawal availability were not publicly verified. | Already listed — status evidence remains partial. |
+| CoinEx | Historical listing; exchange ceased operations 2026-12-22. September API settings retained only as historical evidence. | Closed — not a listing target. |
+| NonKYC | Public asset page recently indexed; September API reported deposits/withdrawals active and `confirmsRequired = 50`. Current operational settings not verified. | Already listed — use as integration-policy reference. |
+| NestEx | Public BC2/USDT page observed; September backend reported trading, deposits and withdrawals enabled with `conf = 50`. Current wallet settings not verified. | Already listed — use as integration-policy reference. |
+| Biconomy | Historical listing confirmed. Current listing operations and wallet settings not independently verified. | Already listed — status evidence remains partial. |
 
-## Prospective target matrix
+## Prospective target matrix — September 2026 research
+
+Fees, application availability and operating status in this matrix were not refreshed in January; recheck before any outreach or payment.
 
 Priority is a working research order based on visible native-chain fit, cost/barrier, and the quality of the public listing path. It is not a recommendation to deposit, trade, or pay a listing fee.
 
@@ -96,4 +100,4 @@ For a prospective native-coin listing, capture:
 
 **Status:** Draft
 **Primary sources checked:** Current official listing/helpdesk/status pages for XeggeX, StakeCube, FreiExchange, SafeTrade, XT.COM, BitMart, LBank, Bitget, Gate, KuCoin, and Exbitron; current MoreBC2 BC2 exchange evidence; reliable reporting of the TradeOgre law-enforcement seizure
-**Notes:** Matrix refreshed on 2026-09-12. CoinEx and NonKYC were removed as targets because BC2 is already listed there; NestEx and Biconomy are also recorded as existing venues. StakeCube and SafeTrade were promoted from follow-up research. TradeOgre and Exbitron were removed from consideration. All prospective fees, requirements, and service status should be rechecked immediately before outreach.
+**Notes:** Matrix refreshed on 2026-09-12. CoinEx is now closed and not a target; NonKYC, NestEx and Biconomy have prior listing evidence and require current operating-status rechecks. StakeCube and SafeTrade were promoted from follow-up research. TradeOgre and Exbitron were removed from consideration. All prospective fees, requirements, and service status should be rechecked immediately before outreach.

@@ -4,6 +4,10 @@
 **Status:** Reviewed / Risk map
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
+> **2027-01-01 currentness update:** The project homepage now links explorer.bitcoin-ii.org and bc2mempool.com as primary and fallback explorer links. Frontend pages for these and bc2.live were observed; the older DDNS explorer was not reachable through the review method. September 2026 API, WebSocket and Electrum checks (including TLS certificate observations) are historical; current protocol service and certificate status have not been re-tested. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This page lists compatibility assumptions that can break BitcoinII / BC2 integrations.
@@ -123,7 +127,7 @@ The older `explorer.bitcoin-ii.org:5008` candidate timed out again in the Septem
 
 **Risk:** Bitcoin-like confirmation counts or an exchange field named `irreversible` may be treated as mathematical finality.
 
-Current BC2 exchange policies differ materially: CoinEx exposes a `2` / `6` staged policy while NonKYC and NestEx each expose 50-confirmation settings. Those are service policies, not consensus guarantees.
+September 2026 BC2 exchange policies differed materially: CoinEx reported a `2` / `6` staged policy before its December closure; NonKYC and NestEx each reported 50 confirmations. Those are service policies, not consensus guarantees.
 
 Current BitcoinII chain selection is work-based, and ShockWave changes per-block difficulty behavior. Operational risk systems should not assume equal block counts always imply equal added work.
 

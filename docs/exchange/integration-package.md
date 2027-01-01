@@ -4,6 +4,8 @@
 **Status:** Draft
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This page is a working exchange and infrastructure integration package for BitcoinII (BC2).
@@ -178,11 +180,11 @@ Public explorer reachability is **Publicly observed**, not a custody-grade avail
 
 ## Exchange confirmation evidence and provisional policy
 
-Current direct exchange evidence recorded on 2026-09-12:
+Historical direct exchange evidence recorded on 2026-09-12:
 
 | Exchange | Observed BC2 setting | Current interpretation |
 |---|---|---|
-| CoinEx | `safe_confirmations = 2`; `irreversible_confirmations = 6` | Aggressive staged exchange policy. `irreversible` is CoinEx terminology, not protocol finality. |
+| CoinEx (historical; closed) | `safe_confirmations = 2`; `irreversible_confirmations = 6` | Aggressive staged exchange policy. `irreversible` is CoinEx terminology, not protocol finality. |
 | NonKYC | `confirmsRequired = 50`; `securityConfirmsRequired = 20` | `50` is the clearest deposit threshold. The separate security field's public semantics are unresolved. |
 | NestEx | explicit BC2 backend `conf = 50` | Confirms that BC2 itself, not only the frontend fallback, is configured for 50. |
 | Biconomy | count not publicly exposed | Listing confirmed; present withdrawal status and confirmation count remain unverified. |
@@ -195,8 +197,8 @@ MoreBC2 currently uses **50 confirmations as a provisional normal-deposit baseli
 
 Why:
 
-- two independently queried active BC2 venues explicitly use 50;
-- CoinEx's 2/6 policy demonstrates that exchange risk tolerance varies materially;
+- two independently queried BC2 venues explicitly reported 50 on 2026-09-12;
+- CoinEx's historical 2/6 policy demonstrates that exchange risk tolerance varies materially;
 - BC2 selects the best chain by accumulated work, while ShockWave can change required work from block to block.
 
 This value is operational guidance, not a protocol rule or mathematical finality claim.

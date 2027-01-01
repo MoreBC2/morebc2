@@ -7,6 +7,8 @@ This registry helps contributors choose appropriate sources for BitcoinII (BC2) 
 
 It does not prove that every listed source is complete, permanently available, or authoritative for every kind of claim. Source authority is **claim-specific**: current BitcoinII source is strongest for protocol behavior, while an exchange's own API is strongest for that exchange's current operational policy.
 
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](docs/verification/ecosystem-currentness-2027-01-01.md).
+
 ## Source strength and scope
 
 | Source type | Strongest use | Important boundary |
@@ -62,9 +64,9 @@ Use it for project-controlled links, user-facing information, and ecosystem navi
 
 ## Explorers and public infrastructure
 
-The current dated explorer hierarchy is:
+The January 2027 project links and dated September infrastructure record distinguish these services:
 
-1. `https://bitcoinii.ddns.net/explorer/` — Official BitcoinII Explorer.
+1. `https://bitcoinii.ddns.net/explorer/` — historical self-identified official explorer; current reachability not established.
 2. `https://explorer.bitcoin-ii.org` — project-linked by domain, independently run/community-funded; footer identifies CapsPool.io infrastructure.
 3. `https://bc2mempool.com` — supplemental public explorer/API service.
 4. `https://bc2.live` — supplemental public explorer/frontend.
@@ -86,9 +88,9 @@ For an exchange's own confirmation count, deposit/withdrawal state, or listing r
 
 It remains third-party evidence relative to BitcoinII protocol behavior.
 
-Current-dated BC2 exchange confirmation evidence is recorded separately so changing exchange policy is not confused with protocol constants:
+Dated BC2 exchange confirmation evidence is recorded separately so changing exchange policy is not confused with protocol constants:
 
-- CoinEx: `2` safe / `6` exchange-defined `irreversible` confirmations.
+- CoinEx (historical; closed): `2` safe / `6` exchange-defined `irreversible` confirmations.
 - NonKYC: `50` required confirmations.
 - NestEx: explicit BC2 backend `conf = 50`.
 - Biconomy: listing established; current confirmation count remains unresolved.

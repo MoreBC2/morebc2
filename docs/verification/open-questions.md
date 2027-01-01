@@ -4,6 +4,8 @@
 **Status:** Reviewed / Partial  
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This backlog tracks unresolved questions after the coordinated BitcoinII Core `v31.1.0` documentation, architecture, wallet, mining, compatibility, node, release, and Developers / Source Atlas audits.
@@ -109,7 +111,7 @@ See [Research: difficulty adjustment notes](../research/difficulty-adjustment-no
 
 ### How should the provisional 50-confirmation baseline be maintained?
 
-**Known:** CoinEx exposes `2/6`; NonKYC exposes `50`; NestEx exposes BC2 `50`; Biconomy's exact current count remains publicly unverified.
+**Known:** In September 2026, CoinEx reported `2/6` before closure, NonKYC reported `50`, and NestEx reported BC2 `50`; current confirmation counts at operating venues remain to be rechecked.
 
 **Open:**
 

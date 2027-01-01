@@ -4,6 +4,8 @@
 **Status:** Reviewed / Partial  
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 A transaction gains confirmations after it is included in a block on the active best-work chain.
@@ -43,15 +45,15 @@ See [Life of a reorganization](../architecture/life-of-a-reorg.md) and [Deposit 
 
 ## Current exchange-policy evidence
 
-MoreBC2's 2026-09-12 public exchange check found these current BC2 settings:
+MoreBC2’s 2026-09-12 public exchange check found these then-current BC2 settings:
 
 | Venue | Observed setting | Interpretation boundary |
 |---|---:|---|
-| CoinEx | `safe_confirmations = 2` | Exchange policy field, not a protocol rule |
-| CoinEx | `irreversible_confirmations = 6` | Exchange terminology only; **not** cryptographic irreversibility |
-| NonKYC | `confirmsRequired = 50` | Explicit current deposit-confirmation setting |
+| CoinEx (historical; closed) | `safe_confirmations = 2` | Exchange policy field, not a protocol rule |
+| CoinEx (historical; closed) | `irreversible_confirmations = 6` | Exchange terminology only; **not** cryptographic irreversibility |
+| NonKYC | `confirmsRequired = 50` | Explicit historical deposit-confirmation setting |
 | NonKYC | `securityConfirmsRequired = 20` | Field observed, but public semantics were not established |
-| NestEx | `conf = 50` | Explicit current BC2 backend confirmation setting |
+| NestEx | `conf = 50` | Explicit historical BC2 backend confirmation setting |
 | Biconomy | not publicly established | BC2 listing exists, but the exact current count was not exposed in the checked public data |
 
 Based on two independently queried venues explicitly using 50, MoreBC2 currently uses **50 confirmations as a provisional baseline for ordinary exchange deposits**.

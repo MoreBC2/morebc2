@@ -3,6 +3,8 @@
 **Status:** Public source repository and deployed documentation site; ongoing verification work
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](docs/verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 MoreBC2 is an independently maintained, source-backed documentation and verification project for BitcoinII (BC2).
@@ -38,7 +40,7 @@ These records are deliberately bounded. They do not establish complete productio
 
 ## Current exchange-integration position
 
-Direct exchange evidence supports **50 confirmations as a provisional MoreBC2 normal-deposit baseline** because NonKYC and NestEx independently expose 50-confirmation BC2 settings. CoinEx uses a much more aggressive `2` / `6` staged policy.
+September 2026 direct exchange evidence informs **50 confirmations as a provisional MoreBC2 normal-deposit baseline** because NonKYC and NestEx independently reported 50. CoinEx previously used a `2` / `6` staged policy and ceased operations on 2026-12-22.
 
 This is operational MoreBC2 guidance, not a BitcoinII consensus rule, maintainer mandate, or mathematical-finality claim. See [Exchange confirmation evidence — 2026-09-12](docs/verification/exchange-confirmation-evidence-2026-09-12.md).
 

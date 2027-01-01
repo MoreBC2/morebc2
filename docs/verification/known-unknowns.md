@@ -4,6 +4,8 @@
 **Status:** Reviewed / Partial  
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This page lists the highest-level things MoreBC2 still does **not** know or has not yet demonstrated.
@@ -117,7 +119,7 @@ No finite confirmation count should be presented as cryptographic finality.
 
 Direct 2026-09-12 evidence established:
 
-- CoinEx: `safe_confirmations = 2`, `irreversible_confirmations = 6`;
+- CoinEx (historical; closed): `safe_confirmations = 2`, `irreversible_confirmations = 6`;
 - NonKYC: `confirmsRequired = 50`;
 - NestEx: BC2 `conf = 50`;
 - Biconomy: listing confirmed, exact current count not publicly established.

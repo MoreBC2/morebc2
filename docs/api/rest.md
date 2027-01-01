@@ -4,6 +4,8 @@
 **Status:** Draft / Observed partial
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** The project homepage now links explorer.bitcoin-ii.org and bc2mempool.com as primary and fallback explorer links. Frontend pages for these and bc2.live were observed; the older DDNS explorer was not reachable through the review method. September 2026 API, WebSocket and Electrum checks (including TLS certificate observations) are historical; current protocol service and certificate status have not been re-tested. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 MoreBC2 now has current September evidence for two distinct public REST families:
@@ -15,7 +17,7 @@ Primary evidence: [Public infrastructure smoke test — 2026-09-11](../verificat
 
 These are dated observations, not guarantees of uptime, schema stability, or custody suitability.
 
-## Official BitcoinII Explorer API
+## Historical DDNS explorer API (September 2026)
 
 Base explorer:
 

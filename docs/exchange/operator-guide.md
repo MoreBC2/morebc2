@@ -4,6 +4,8 @@
 **Status:** Draft
 **Last reviewed:** 2026-09-12
 
+> **2027-01-01 currentness update:** CoinEx ceased operations on 2026-12-22. September 2026 exchange settings are historical observations, not freshly verified operating policies. The provisional 50-confirmation guidance remains MoreBC2 policy, not consensus or a currently verified exchange requirement. See [January 2027 ecosystem currentness check](../verification/ecosystem-currentness-2027-01-01.md).
+
 ## Summary
 
 This guide is for exchanges and service providers considering BitcoinII (BC2) integration.
@@ -95,9 +97,9 @@ This guide states operational facts and does not grant rights in that implementa
 
 ### Provisional confirmation baseline
 
-Current exchange evidence recorded on 2026-09-12 shows:
+Historical exchange evidence recorded on 2026-09-12 shows:
 
-- CoinEx: `2` safe confirmations and `6` confirmations at its exchange-defined `irreversible` stage.
+- CoinEx (historical; closed): `2` safe confirmations and `6` confirmations at its exchange-defined `irreversible` stage.
 - NonKYC: `50` required confirmations.
 - NestEx: explicit BC2 backend value `conf = 50`.
 - Biconomy: confirmation count not publicly verified.
@@ -193,4 +195,4 @@ Needs additional production-focused documentation for:
 
 **Status:** Draft
 **Primary sources checked:** BitcoinII Core v31.1.0 release metadata and release-pinned source, current MoreBC2 v31.1.0 runtime records, and current-dated exchange API evidence
-**Notes:** The guide now includes a provisional 50-confirmation normal-deposit baseline grounded in current exchange observations. It remains a draft because confirmation guidance still needs chainwork examples and community/maintainer review, while production deposit/withdrawal architecture, custody controls, and technical contact process remain incomplete.
+**Notes:** The guide now includes a provisional 50-confirmation normal-deposit baseline grounded in September 2026 exchange observations. It remains a draft because confirmation guidance still needs chainwork examples and community/maintainer review, while production deposit/withdrawal architecture, custody controls, and technical contact process remain incomplete.
