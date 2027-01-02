@@ -24,7 +24,7 @@ permissions:
 jobs:
   build:
     runs-on: ${{ github.head_ref == 'site/protocol-archive' && 'ubuntu-24.04' || 'ubuntu-latest' }}
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -60,13 +60,14 @@ jobs:
           trap 'kill "$server" || true' EXIT
           node scripts/capture-portal-preview.mjs
           node scripts/check-release-browser.mjs
+          node scripts/check-all-pages.mjs
 
       - name: Observe external ecosystem links (read-only, review only)
         if: always() && github.head_ref == 'site/protocol-archive'
         continue-on-error: true
         run: |
           mkdir -p release-qa
-          node scripts/check-ecosystem-links.mjs > release-qa/external-link-report.json
+          node scripts/check-all-external-links.mjs > release-qa/all-external-links.json
 
       - name: Upload rendered visual review pack
         if: always() && github.head_ref == 'site/protocol-archive'
