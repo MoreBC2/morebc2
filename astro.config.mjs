@@ -18,7 +18,7 @@ export default defineConfig({
       disable404Route: true,
       lastUpdated: true,
       pagination: true,
-      components: { SiteTitle: './src/components/ArchiveSiteTitle.astro' },
+      components: { SiteTitle: './src/components/ArchiveSiteTitle.astro', Search: './src/components/ArchiveSearch.astro' },
       customCss: ['./src/styles/morebc2.css'],
       sidebar: [
         {

@@ -52,6 +52,8 @@ Direct framework and tooling families include:
 - [`@astrojs/check`](https://github.com/withastro/astro) — MIT; and
 - [TypeScript](https://github.com/microsoft/TypeScript) — Apache License 2.0.
 
+The MoreBC2 search override at `src/components/ArchiveSearch.astro` adapts [Starlight 0.41.7 Search.astro](https://github.com/withastro/starlight/blob/%40astrojs/starlight%400.41.7/packages/starlight/components/Search.astro) (Git blob `d8c80d826995d6c8ce598aa618ddf7ea575ecadc`) to initialize search on demand and handle load failure. The original Astro contributors MIT copyright and license are retained verbatim at `public/licenses/starlight.txt` (served as `/licenses/starlight.txt`).
+
 Those references summarize direct package metadata; the packages’ own files and repositories control. Transitive packages retain their own licenses. The lockfile contains 561 package entries, but the built site does not necessarily distribute every listed package. License and notice obligations must be evaluated against the actual artifact that is published or distributed. A reviewed artifact-specific dependency license bundle has not yet been generated.
 
 ## Assets

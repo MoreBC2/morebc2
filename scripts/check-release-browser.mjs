@@ -71,7 +71,7 @@ for (const {engine,label,...options} of configs) {
     const context = await browser.newContext({...options, reducedMotion:'reduce'});
     const page = await context.newPage();
     page.setDefaultTimeout(12000);
-    const runtimeErrors = new Set(), sameOriginFailures = new Set(), outbound = new Set();
+    const runtimeErrors = new Set(), sameOriginFailures = new Set(), outbound = new Set(), searchModuleRequests = [];
     // This website is static. Block requests to external hosts so the QA run
     // cannot contact listed services, including via inadvertent redirects.
     await context.route('**/*', route => {
@@ -79,7 +79,8 @@ for (const {engine,label,...options} of configs) {
       if (u.origin === base || ['data:', 'blob:'].includes(u.protocol)) return route.continue();
       outbound.add(u.origin); return route.abort();
     });
-    page.on('pageerror', e => runtimeErrors.add(page.url()+' '+String(e.message)));
+    page.on('pageerror', e => runtimeErrors.add(page.url()+' '+String(e.stack || e.message)));
+    page.on('request', r => { if(urlPath(r.url()) === '/pagefind/pagefind.js') searchModuleRequests.push(r.url()); });
     page.on('response', r => { if (r.url().startsWith(base + '/') && r.status() >= 400) sameOriginFailures.add(r.status()+' '+urlPath(r.url())); });
     page.on('requestfailed', r => { if (r.url().startsWith(base + '/') && !/aborted|cancelled/i.test(r.failure()?.errorText || '')) sameOriginFailures.add('network '+urlPath(r.url())+' '+r.failure()?.errorText); });
     await check(label,'route headings, responsive layouts, images', async () => {
@@ -140,11 +141,20 @@ for (const {engine,label,...options} of configs) {
       await page.locator('starlight-theme-select select:visible').first().selectOption('auto');
       return { mobile, theme:chosen };
     });
+    await check(label,'ordinary navigation does not initialize search', async () => {
+      for (const route of ['/','/ecosystem/','/ecosystem/community-projects/','/','/ecosystem/']) {
+        await page.goto(base+route,{waitUntil:'domcontentloaded'});
+      }
+      await settle(page);
+      ensure(!searchModuleRequests.length,'Search module loaded before search opened');
+      return {rapidNavigations:5,searchModuleRequests:0};
+    });
     await check(label,'search modal, result navigation, keyboard dismissal', async () => {
       await goto(page,'/');
       const button=searchButton(page);
       await button.click();
       await searchInput(page).waitFor({state:'visible'});
+      ensure(searchModuleRequests.length>0,'Search module not loaded when dialog opened');
       await searchInput(page).fill('BC2 Radio');
       const result=searchDialog(page).locator('a[href*="/ecosystem/community-projects"]').first();
       await result.waitFor({state:'visible',timeout:20000});
@@ -184,6 +194,26 @@ for (const {engine,label,...options} of configs) {
       await page.waitForURL('**/ecosystem/'); await settle(page);
       return {recoverable:true};
     });
+    if(label==='chromium-desktop-light') {
+      await check(label,'search load failure and reload recovery',async()=>{
+        const probe=await context.newPage();
+        const errors=[];
+        probe.on('pageerror',e=>errors.push(String(e.message)));
+        try {
+          await probe.route('**/pagefind/pagefind.js',r=>r.abort('failed'));
+          await goto(probe,'/');
+          await searchButton(probe).click();
+          await probe.getByRole('button',{name:'Reload to retry'}).waitFor({state:'visible'});
+          ensure((await probe.locator('[data-search-status]').innerText()).includes('Search could not load'),'No recovery message');
+          await probe.unroute('**/pagefind/pagefind.js');
+          await Promise.all([probe.waitForNavigation({waitUntil:'load'}),probe.getByRole('button',{name:'Reload to retry'}).click()]);
+          await searchButton(probe).click();
+          await searchInput(probe).waitFor({state:'visible'});
+          ensure(!errors.length,'Uncaught search load error '+errors.join('; '));
+          return {handledFailure:true,recovered:true};
+        } finally { await probe.close(); }
+      });
+    }
     // Automated WCAG checks supplement (not replace) human testing.
     if (label.startsWith('chromium')) {
       for (const route of ['/', '/ecosystem/', '/ecosystem/community-projects/', '/documentation/network-specifications/', '/wallets/wallet-guide/', '/404.html']) {

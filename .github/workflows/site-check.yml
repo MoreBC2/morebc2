@@ -62,8 +62,10 @@ jobs:
           server=$!
           trap 'kill "$server" || true' EXIT
           node scripts/capture-portal-preview.mjs
-          node scripts/check-release-browser.mjs
-          node scripts/check-all-pages.mjs
+          status=0
+          node scripts/check-release-browser.mjs || status=1
+          node scripts/check-all-pages.mjs || status=1
+          exit "$status"
 
       - name: Observe external ecosystem links (read-only, review only)
         if: always() && github.head_ref == 'site/protocol-archive'
