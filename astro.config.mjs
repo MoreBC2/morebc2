@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import rehypeAccessibleDocs from './scripts/rehype-accessible-docs.mjs';
 
 const generatedSection = (label, directory) => ({
   label,
@@ -9,6 +10,7 @@ const generatedSection = (label, directory) => ({
 
 export default defineConfig({
   site: 'https://morebc2.com',
+  markdown: { rehypePlugins: [rehypeAccessibleDocs] },
   integrations: [
     starlight({
       title: 'MoreBC2',

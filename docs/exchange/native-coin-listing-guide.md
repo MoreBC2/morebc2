@@ -50,7 +50,7 @@ MoreBC2 is an independent documentation project. It should not claim to be the B
 
 This is not merely a wording preference:
 
-- XeggeX explicitly requires the applicant to be part of the official asset team or to have specific permission from that team.
+- The September 2026 XeggeX listing page required team membership or authorization; XeggeX is no longer a current candidate (see below).
 - KuCoin's current process requests project-owner details, legal-entity material, security/audit documentation, and KYC information for core project members.
 
 The correct role for MoreBC2 is to make the technical packet strong enough that an authorized BitcoinII representative can submit it, or to provide the packet to an exchange when the exchange accepts independent integration information.
@@ -103,11 +103,10 @@ When adding or refreshing an exchange target:
 
 ### Native-focused prospective targets
 
-Current public evidence makes these the most relevant first-pass research candidates:
+September 2026 research identified these candidates. No current fees or active listing processes are established by that research; recheck each operator, including official contact paths and current availability, before any outreach.
 
 - **StakeCube** — publishes a native asset/coin listing option and a $1,000 fee.
-- **XeggeX** — explicitly supports native assets, publishes a $5,000 integration fee and liquidity requirement, and requires official-team status or team permission.
-- **FreiExchange / FreiXLite** — current Add Coin form remains live; its older FAQ says it supports coins rather than common contract-token formats and states no listing fee.
+- **FreiExchange / FreiXLite** — historical Add Coin form and no-fee FAQ. January 2027 helpdesk DNS checks failed although the operator [about page](https://freiexchange.com/pages/about) remained available; current listing availability and fees are unverified.
 - **SafeTrade** — current status/listing material demonstrates ongoing native/PoW chain integrations, though a public listing-fee/application path was not established in this review.
 - **XT.COM** — current listing page advertises integration with 240+ mainnets and a technical/compliance review process.
 
@@ -127,6 +126,8 @@ KuCoin is especially high-barrier for an independent community submission becaus
 
 ### Do not target
 
+- **XeggeX** — old listing domain failed the January 2027 DNS check; [third-party status evidence](https://blockspot.io/exchange/xeggex/) marks the venue offline. Exclude unless legitimate current operations and listing path are independently established.
+
 - **TradeOgre** — reported dismantled and seized by Canadian law enforcement in September 2025.
 - **Exbitron** — its own site states that the exchange is shutting down permanently.
 
@@ -134,10 +135,10 @@ Other older candidate names should not be promoted without a current primary-sou
 
 ## Sources checked on 2026-09-12
 
-- XeggeX listing page: https://xeggex.com/listing
+- XeggeX historical listing page (not currently usable): `https://xeggex.com/listing`
 - StakeCube listing page: https://stakecube.net/listing
-- FreiExchange current Add Coin form: https://helpdesk.freiexchange.com/open.php
-- FreiExchange older listing FAQ: https://helpdesk.freiexchange.com/kb/faq.php?id=3
+- FreiExchange historical Add Coin form (current reachability unconfirmed): `https://helpdesk.freiexchange.com/open.php`
+- FreiExchange older listing FAQ (historical fee evidence): `https://helpdesk.freiexchange.com/kb/faq.php?id=3`
 - SafeTrade status page: https://safetrade.com/status
 - SafeTrade recent native/PoW listing example: https://support.safetrade.com/hc/en-us/articles/48550294413581-Parano1d-NOID-has-been-listed-on-SafeTrade
 - XT.COM listing page: https://www.xt.com/en/listing
@@ -151,5 +152,5 @@ Other older candidate names should not be promoted without a current primary-sou
 ## Verification
 
 **Status:** Draft
-**Primary sources checked:** Current official exchange listing/helpdesk/status pages plus current MoreBC2 BC2 exchange evidence
+**Primary sources checked:** September 2026 official exchange listing/helpdesk/status pages plus current MoreBC2 BC2 exchange evidence
 **Notes:** Refreshed on 2026-09-12. The guide now distinguishes existing BC2 venues from prospective targets, records applicant-authority constraints, and links the provisional 50-confirmation baseline. It does not claim that any prospective exchange will accept BC2 or that a listed exchange is safe, liquid, or available in every jurisdiction.

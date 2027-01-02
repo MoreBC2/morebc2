@@ -18,7 +18,7 @@ This is a research and prioritization document, not an endorsement of any exchan
 
 MoreBC2 is an independent documentation project and should not imply that it represents BitcoinII maintainers or the project team.
 
-Some exchanges explicitly require the applicant to be part of the official asset team or to have permission from that team. XeggeX states this directly. Other exchanges request project-owner, legal-entity, or core-team information.
+Some exchanges explicitly require the applicant to be part of the official asset team or to have permission from that team. The September XeggeX listing research recorded this requirement; XeggeX is excluded from current targets. Other exchanges request project-owner, legal-entity, or core-team information.
 
 Where an exchange requires project-team authority, MoreBC2 can prepare technical documentation and a listing packet, but the actual application should be submitted by an authorized project representative or with documented permission.
 
@@ -35,15 +35,14 @@ Historical exchange evidence is maintained in [Exchange confirmation evidence �
 
 ## Prospective target matrix — September 2026 research
 
-Fees, application availability and operating status in this matrix were not refreshed in January; recheck before any outreach or payment.
+This is the September 2026 research order, not a current ranking or endorsement. The January link review excluded XeggeX, whose listing domain could not be resolved. Other fees, application availability and operating status have not been established afresh; recheck before any outreach or payment.
 
 Priority is a working research order based on visible native-chain fit, cost/barrier, and the quality of the public listing path. It is not a recommendation to deposit, trade, or pay a listing fee.
 
 | Priority | Exchange | Native-chain signal | Public path / fee | Current BC2 fit | Important caveat | Source checked |
 |---:|---|---|---|---|---|---|
 | 1 | StakeCube | Strong | Public native-asset listing page; **$1,000** native coin fee | Strong first-pass candidate | Exchange may decline; current page says fee/options can change. | https://stakecube.net/listing |
-| 2 | XeggeX | Strong | Public listing page; **$5,000** integration fee plus **$400 TVL per spot market** | Strong technical fit | Applicant must be official team or have specific team permission. Native integration estimate is 7–14 days. | https://xeggex.com/listing |
-| 3 | FreiExchange / FreiXLite | Strong | Current helpdesk exposes an Add Coin form; older FAQ states no listing fee, donations accepted | Strong low-cost/native candidate | No-fee statement is from an old FAQ. Current form says integration can take roughly 1 day to 1 month; old FAQ says 6–8 weeks. Do not promise a timeframe. | https://helpdesk.freiexchange.com/open.php ; https://helpdesk.freiexchange.com/kb/faq.php?id=3 |
+| 3 | FreiExchange / FreiXLite | Previously strong | September Add Coin form and older no-fee FAQ; current about page visible | Research candidate, not a qualified listing | 2027-01-01 DNS checks for the helpdesk failed; indexed pages remain visible. Fees, timing and acceptance must be confirmed directly. | [Operator about page](https://freiexchange.com/pages/about) |
 | 4 | SafeTrade | Strong operational signal | No public fee/application route established in this review | Worth direct contact/research | Current status page shows many native networks and per-coin confirmation settings; recent 2026 listings include independent PoW/L1 projects. Listing terms still need direct confirmation. | https://safetrade.com/status ; https://support.safetrade.com/hc/en-us/articles/48550294413581-Parano1d-NOID-has-been-listed-on-SafeTrade |
 | 5 | XT.COM | Moderate-to-strong | Public application; negotiated/tiered payment model | Plausible target | Page advertises integration with 240+ mainnets and security/compliance/technical screening; actual BC2 acceptance and price require application. | https://www.xt.com/en/listing |
 | 6 | BitMart | Moderate | Public application/helpdesk contact; fee not published in checked source | Plausible target | Public helpdesk is brief; native-chain requirements require direct follow-up. | https://bitmart.zendesk.com/hc/en-us/articles/360001865554-Get-Listed-on-BitMart |
@@ -53,6 +52,10 @@ Priority is a working research order based on visible native-chain fit, cost/bar
 | 10 | KuCoin | High-barrier public process | AssetsHub listing application; fee not established in checked source | Long-term stretch target | Current help requires project-owner details, legal entity records, legal opinion, whitepaper, third-party security review/audit material, and KYC for at least three core project members. This is not an appropriate unauthorised community submission. | https://www.kucoin.com/support/26125293810713 ; https://www.kucoin.com/listing |
 
 ## Removed or excluded candidates
+
+### XeggeX — exclude pending verified resumption
+
+The January 2027 link check could not resolve the old listing domain. [Blockspot](https://blockspot.io/exchange/xeggex/) independently marks the venue offline since October 2026; this is third-party status evidence, not a definitive finding about the operator or its funds. The September listing price of $5,000 plus $400 TVL per market and reported team-authority requirements are historical only. Do not use the old address or send money unless a current legitimate operator and listing process are independently re-established.
 
 ### TradeOgre — exclude
 
@@ -99,5 +102,5 @@ For a prospective native-coin listing, capture:
 ## Verification
 
 **Status:** Draft
-**Primary sources checked:** Current official listing/helpdesk/status pages for XeggeX, StakeCube, FreiExchange, SafeTrade, XT.COM, BitMart, LBank, Bitget, Gate, KuCoin, and Exbitron; current MoreBC2 BC2 exchange evidence; reliable reporting of the TradeOgre law-enforcement seizure
-**Notes:** Matrix refreshed on 2026-09-12. CoinEx is now closed and not a target; NonKYC, NestEx and Biconomy have prior listing evidence and require current operating-status rechecks. StakeCube and SafeTrade were promoted from follow-up research. TradeOgre and Exbitron were removed from consideration. All prospective fees, requirements, and service status should be rechecked immediately before outreach.
+**Primary sources checked:** September 2026 official listing/helpdesk/status pages for XeggeX, StakeCube, FreiExchange, SafeTrade, XT.COM, BitMart, LBank, Bitget, Gate, KuCoin, and Exbitron; current MoreBC2 BC2 exchange evidence; reliable reporting of the TradeOgre law-enforcement seizure
+**Notes:** Matrix refreshed on 2026-09-12. CoinEx is now closed and not a target; NonKYC, NestEx and Biconomy have prior listing evidence and require current operating-status rechecks. StakeCube and SafeTrade were promoted from follow-up research. TradeOgre and Exbitron were removed from consideration. January 2027 link review also excluded XeggeX and marked FreiExchange helpdesk reachability unconfirmed. All prospective fees, requirements, and service status should be rechecked immediately before outreach.

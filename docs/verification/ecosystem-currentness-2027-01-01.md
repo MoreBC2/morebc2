@@ -23,7 +23,7 @@ NonKYC and NestEx explicitly reported 50 confirmations in September 2026; no fre
 
 - [Upstream homepage](https://bitcoin-ii.org/) now describes ShockWave adjustment per block from height 57,750; the September observation of stale pre-ShockWave homepage wording is superseded.
 - [Latest GitHub release metadata](https://api.github.com/repos/Bitcoin-II/BitcoinII-Core/releases/latest) returned v31.1.0, published 2026-08-29. Release binary authentication and new runtime testing are outside this check.
-- [v29 RPC material](https://bitcoin-ii.org/bitcoinii-corerpc-commands-v29.html) remains historical/version-scoped; use release-pinned v31 documentation/source for current behavior.
+- The former v29 RPC reference (`https://bitcoin-ii.org/bitcoinii-corerpc-commands-v29.html`) is historical; direct HEAD returned 404 during the January link check. Use release-pinned v31 documentation/source for current behavior.
 - The homepage identifies [thebitcoinii.org](https://thebitcoinii.org/) as a mirror. The [community page](https://bitcoin-ii.org/community/index.html) provides the current community links, including BC2 Radio; this does not independently verify community project operations.
 
 ## Source-default recheck

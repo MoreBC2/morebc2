@@ -158,7 +158,7 @@ See [Deposit monitoring](deposit-monitoring.md) and [Exchange confirmation evide
 |---|---|---|
 | Exchange target matrix | Current-dated draft | Refreshed 2026-09-12 with existing venues separated from prospective targets and dead targets removed. |
 | Listing packet template | Current-dated draft | Refreshed 2026-09-12 with stable BC2 facts, evidence links, confirmation guidance, and applicant-authority wording. |
-| Applicant-authority check | Required per exchange | XeggeX and high-barrier venues make this an explicit pre-submission check. |
+| Applicant-authority check | Required per exchange | Some venues make this an explicit pre-submission check; always verify current requirements and applicant authorization. |
 | Submission tracker | Missing | Track date, submitter, authority, exchange, response, and requested changes. |
 | Standard cover note | Draft | Authorized-representative and independent-contributor variants now exist in the packet template. |
 | Technical follow-up template | Missing / incomplete | Useful after first exchange response. |
