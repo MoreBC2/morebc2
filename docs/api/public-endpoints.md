@@ -136,7 +136,7 @@ Local RPC is not a public endpoint. The entry below is retained as historical Mo
 
 | Endpoint | Purpose | Status at dated check | Last checked | Evidence source | Known limitations |
 |---|---|---|---|---|---|
-| `127.0.0.1:8337` | Historical configured BitcoinII Core v29.1.0 JSON-RPC endpoint | Locally tested with cookie authentication | 2026-07-10 | [Local node inspection](../verification/local-node-inspection-2026-07-10.md), [RPC smoke test](../verification/read-only-rpc-smoke-test-2026-07-10.md) | This was a configured v29.1.0 Windows environment. BitcoinII Core v31.1.0 documents mainnet RPC port `8332` as its default. |
+| `127.0.0.1:8337` | Historical configured BitcoinII Core v29.1.0 JSON-RPC endpoint | Locally tested with cookie authentication | 2026-07-10 | [Local node inspection](../verification/local-node-inspection-2026-07-10.md), [RPC smoke test](../verification/read-only-rpc-smoke-test-2026-07-10.md) | This was a configured v29.1.0 Windows environment. BitcoinII Core v31.1.0 source defines mainnet RPC port `8337` as its default (generated manual values differ). |
 
 ## Verification
 

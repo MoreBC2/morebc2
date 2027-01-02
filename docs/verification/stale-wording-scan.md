@@ -4,6 +4,8 @@
 **Status:** Archived project-management history
 **Last reviewed:** 2026-07-04
 
+> **2027-01-01 note:** The historical discussion of inherited port documentation is preserved. For v31.1.0, the [source-defined RPC defaults](../documentation/network-specifications.md#rpc-defaults-and-current-runtime-evidence) supersede it.
+
 > Archived: this is a dated scan log. Its recorded findings are historical and its former readiness recommendations are not current.
 
 ## Summary

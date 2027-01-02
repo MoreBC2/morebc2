@@ -85,17 +85,17 @@ rpcbind=127.0.0.1
 rpcallowip=127.0.0.1
 ```
 
-`28332` was chosen only because local default port `8332` was already occupied by unrelated software.
+`28332` was chosen because local port `8332`, cited by the inherited manual at the time, was already occupied by unrelated software. The source-defined default `8337` was not tested.
 
-Current v31 JSON-RPC defaults are:
+Current v31 JSON-RPC defaults are defined by [release-pinned `src/chainparamsbase.cpp`](https://github.com/Bitcoin-II/BitcoinII-Core/blob/8daaf7b12e71d3646eed787f040bf2899a69dc1c/src/chainparamsbase.cpp); see [the documented discrepancy](../documentation/network-specifications.md#rpc-defaults-and-current-runtime-evidence):
 
 | Network | Default RPC port |
 |---|---:|
-| mainnet | `8332` |
-| testnet3 | `18332` |
-| testnet4 | `48332` |
-| signet | `38332` |
-| regtest | `18443` |
+| mainnet | `8337` |
+| testnet3 | `18337` |
+| testnet4 | `48337` |
+| signet | `38337` |
+| regtest | `18447` |
 
 If you choose a different loopback RPC port, use the same value consistently in the configuration and client calls.
 
@@ -378,7 +378,7 @@ This is bounded restart evidence, not an exhaustive corruption/recovery test.
 
 ### RPC port already in use
 
-The September test encountered this on the ordinary mainnet RPC default `8332`, which was owned by unrelated software.
+The September test encountered this on the then-documented port `8332` (not the v31 implementation default), which was owned by unrelated software.
 
 Choose a free loopback port and update both the node arguments/config and your client URI. Do not widen the RPC bind address.
 

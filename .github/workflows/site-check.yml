@@ -43,7 +43,10 @@ jobs:
         run: npm run build
 
       - name: Type and content check
-        run: npm run check
+        run: |
+          npm run check
+          npm run check:windows-node-docs
+          node scripts/check-rpc-defaults.mjs
 
 
       - name: Install preview browser (review branch only)

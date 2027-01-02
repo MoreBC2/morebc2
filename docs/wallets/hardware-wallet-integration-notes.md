@@ -83,7 +83,7 @@ A production wallet integration should qualify its own BitcoinII Core `v31.1.0` 
 Relevant defaults and design points include:
 
 - mainnet P2P port `8338`;
-- documented mainnet JSON-RPC default `8332`, which is operator-configurable;
+- source-defined mainnet JSON-RPC default `8337`, which is operator-configurable;
 - `server=1` when the Qt application is used as an RPC server;
 - loopback or a trusted private network, authentication, firewalling, and least privilege—never unauthenticated public RPC;
 - an explicit decision on pruning and optional indexes, because transaction lookup, rescans, and historical access depend on retained data and index configuration;

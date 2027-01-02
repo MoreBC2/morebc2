@@ -30,7 +30,7 @@ The current documentation baseline includes:
 - consensus-level data restrictions from height `57750`;
 - BC2 replay protection from height `57750` using fork/domain id `0x01324342`;
 - fork-aware header synchronization;
-- mainnet P2P default `8338` and documented mainnet RPC default `8332`;
+- mainnet P2P default `8338` and source-defined mainnet RPC default `8337`;
 - current checkpoint data through height `57752`;
 - current `v31.1.0` release metadata and six uploaded release assets.
 

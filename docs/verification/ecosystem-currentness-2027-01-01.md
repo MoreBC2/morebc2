@@ -26,6 +26,10 @@ NonKYC and NestEx explicitly reported 50 confirmations in September 2026; no fre
 - [v29 RPC material](https://bitcoin-ii.org/bitcoinii-corerpc-commands-v29.html) remains historical/version-scoped; use release-pinned v31 documentation/source for current behavior.
 - The homepage identifies [thebitcoinii.org](https://thebitcoinii.org/) as a mirror. The [community page](https://bitcoin-ii.org/community/index.html) provides the current community links, including BC2 Radio; this does not independently verify community project operations.
 
+## Source-default recheck
+
+The [v31.1.0 implementation at the release commit](https://github.com/Bitcoin-II/BitcoinII-Core/blob/8daaf7b12e71d3646eed787f040bf2899a69dc1c/src/chainparamsbase.cpp) defines RPC defaults of 8337 (mainnet), 18337 (testnet3), 48337 (testnet4), 38337 (signet), and 18447 (regtest). The pinned generated CLI manual retains inherited Bitcoin port numbers. Current MoreBC2 guidance follows the implementation; the dated Windows tests used explicit overrides and have not been repeated. See [network specifications](../documentation/network-specifications.md#rpc-defaults-and-current-runtime-evidence).
+
 ## Wallets
 
 - [Project wallet page](https://bitcoin-ii.org/wallet/index.html): recommends Core and does not recommend third-party mobile, web or hardware wallets. It links the [Second Chance Digital Android app](https://play.google.com/store/apps/details?id=org.secondchancedigital.bitcoinii.wallet) (store update shown as 2026-09-22) and [iOS TestFlight beta](https://testflight.apple.com/join/9AZ6RnJX). The latter is not evidence of a general App Store release.

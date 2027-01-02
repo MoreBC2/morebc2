@@ -45,7 +45,7 @@ Reviewed startup behavior includes checks and interactions around:
 - wallet startup options;
 - chainstate, block-manager, and mempool configuration.
 
-Current mainnet source parameters use P2P port `8338`. Current mainnet RPC source/default is `8332`, but RPC is operator-configurable.
+Current mainnet source parameters use P2P port `8338`. Current mainnet RPC source/default is `8337`, but RPC is operator-configurable.
 
 ## Directory isolation and safety
 

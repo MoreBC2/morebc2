@@ -152,7 +152,7 @@ These should not be added to beginner copy/paste docs merely because they exist.
 
 The earlier Windows `v29.1.0` records remain valid for their exact environments, including the July read-only RPC smoke test and August node-operator/peer-discovery work.
 
-Do **not** use the historical configured `8337` or test override `28337` as current mainnet RPC defaults. Current v31 source default is `8332`; current runtime used the operator-selected test override `28332` because `8332` was occupied.
+Do **not** infer a default from historical configuration or test overrides such as `28337` and `28332`. Current v31 source default is `8337`; the September test used the override `28332` because the inherited documentation port `8332` was occupied. It did not exercise default-port binding.
 
 Historical records should remain linked for provenance, not silently rewritten into v31 evidence.
 

@@ -91,21 +91,21 @@ BitcoinII `v31.1.0` mainnet chain parameters set `nDefaultPort = 8338`. For curr
 
 ## RPC defaults and current runtime evidence
 
-Current source/documentation defines these JSON-RPC defaults:
+**Correction (2027-01-01):** [release-pinned `src/chainparamsbase.cpp`](https://github.com/Bitcoin-II/BitcoinII-Core/blob/8daaf7b12e71d3646eed787f040bf2899a69dc1c/src/chainparamsbase.cpp) defines the JSON-RPC defaults below. The [release-pinned CLI manual](https://github.com/Bitcoin-II/BitcoinII-Core/blob/8daaf7b12e71d3646eed787f040bf2899a69dc1c/doc/man/bitcoinII-cli.1) still contains inherited Bitcoin port values; those help examples are inconsistent with the implementation. The [BitcoinII operator page](https://bitcoin-ii.org/developers/) independently lists the source-defined values. This is a documentation correction, not a new runtime test.
 
-- Mainnet: `8332`
-- Testnet3: `18332`
-- Testnet4: `48332`
-- Signet: `38332`
-- Regtest: `18443`
+- Mainnet: `8337`
+- Testnet3: `18337`
+- Testnet4: `48337`
+- Signet: `38337`
+- Regtest: `18447`
 
 RPC is operator-configurable and Qt does not expose RPC unless server mode is enabled.
 
-MoreBC2's September 11 `v31.1.0` Windows mainnet validation used an explicit loopback override, `127.0.0.1:28332`, because local port `8332` was already occupied by unrelated software. Random-cookie authentication worked, and the node answered the requested current RPC methods.
+MoreBC2's September 11 `v31.1.0` Windows mainnet validation used an explicit loopback override, `127.0.0.1:28332`, because the then-used documentation value `8332` was occupied by unrelated software. The test exercised only the explicit override, not the source-defined default. Random-cookie authentication worked, and the node answered the requested current RPC methods.
 
 That test therefore confirms current v31 RPC behavior under an explicit override; it does **not** mean `28332` is a BitcoinII default.
 
-A historical `v29.1.0` MoreBC2 test used configured port `8337`. That remains historical configured-runtime evidence only.
+A historical `v29.1.0` MoreBC2 test used configured port `8337`. That remains historical configured-runtime evidence; the current default of the same number is separately established by the v31 release-pinned code.
 
 ## September 11 mainnet runtime identity
 

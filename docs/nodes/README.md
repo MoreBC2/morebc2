@@ -60,15 +60,15 @@ That is point-in-time evidence, not a guarantee that every future startup will f
 
 ## RPC
 
-Current v31 source/docs use these default JSON-RPC ports:
+Current v31 [release-pinned `src/chainparamsbase.cpp`](https://github.com/Bitcoin-II/BitcoinII-Core/blob/8daaf7b12e71d3646eed787f040bf2899a69dc1c/src/chainparamsbase.cpp) defines these default JSON-RPC ports. The generated CLI manual contains inherited values:
 
 | Network | Default RPC port |
 |---|---:|
-| mainnet | `8332` |
-| testnet3 | `18332` |
-| testnet4 | `48332` |
-| signet | `38332` |
-| regtest | `18443` |
+| mainnet | `8337` |
+| testnet3 | `18337` |
+| testnet4 | `48337` |
+| signet | `38337` |
+| regtest | `18447` |
 
 The September mainnet test used explicit loopback port `28332` because local `8332` was already occupied by unrelated software. The separate isolated regtest wallet/PSBT test used `29443`.
 

@@ -45,7 +45,7 @@ Current source and release material establish:
 - replay-protection fork/domain id: `0x01324342`;
 - fork-aware header synchronization;
 - mainnet P2P default: `8338`;
-- documented mainnet JSON-RPC default: `8332`, operator-configurable.
+- source-defined mainnet JSON-RPC default: `8337`, operator-configurable.
 
 The inherited 14-day / 2016-block retarget parameters describe historical/pre-ShockWave behavior and must not be presented as the current post-`57750` difficulty schedule.
 

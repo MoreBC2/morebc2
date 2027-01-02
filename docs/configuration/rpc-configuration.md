@@ -28,19 +28,19 @@ A production exchange/explorer architecture may use different authentication/net
 
 ## Current v31 RPC defaults
 
-BitcoinII Core `v31.1.0` documentation consistently gives these JSON-RPC defaults:
+BitcoinII Core `v31.1.0` [release-pinned `src/chainparamsbase.cpp`](https://github.com/Bitcoin-II/BitcoinII-Core/blob/8daaf7b12e71d3646eed787f040bf2899a69dc1c/src/chainparamsbase.cpp) defines these JSON-RPC defaults. Generated manual/help examples may still contain inherited Bitcoin values; refer to the [network specifications](../documentation/network-specifications.md#rpc-defaults-and-current-runtime-evidence) for the discrepancy and evidence boundary.
 
 | Network | Default RPC port |
 |---|---:|
-| mainnet | `8332` |
-| testnet3 | `18332` |
-| testnet4 | `48332` |
-| signet | `38332` |
-| regtest | `18443` |
+| mainnet | `8337` |
+| testnet3 | `18337` |
+| testnet4 | `48337` |
+| signet | `38337` |
+| regtest | `18447` |
 
 These are defaults, not protocol constants. `rpcport` is operator-configurable.
 
-The old MoreBC2 v29 observation of mainnet RPC on `8337` remains valid only as historical configured-runtime evidence for that test environment. It must not be presented as the current v31 mainnet default.
+The old MoreBC2 v29 observation of mainnet RPC on `8337` is historical configured-runtime evidence. The v31 source independently establishes `8337` as the current implementation default.
 
 ## Current v31 mainnet runtime configuration
 
@@ -55,7 +55,7 @@ rpcallowip=127.0.0.1
 
 Why `28332`?
 
-Local `8332` was already occupied by unrelated software, so the test deliberately selected a free loopback-only port.
+The test followed then-used documentation, in which `8332` was occupied by unrelated software; it deliberately selected a free loopback-only port. It did not test the source-defined default `8337`.
 
 That makes `28332` a **test override**, not a BitcoinII default.
 
@@ -86,7 +86,7 @@ The separate September PSBT test used:
 
 The node had zero peers. All wallet, PSBT, `testmempoolaccept`, and `sendrawtransaction` calls remained local to the isolated regtest node.
 
-Again, `29443` was a test-selected port, not the regtest default (`18443`).
+Again, `29443` was a test-selected port, not the source-defined regtest default (`18447`).
 
 ## RPC options in current source/config
 

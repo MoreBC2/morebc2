@@ -30,7 +30,7 @@ The 2026-09-11 validation used:
 - random-cookie authentication
 - direct HTTP JSON-RPC from PowerShell
 
-Port `28332` was a test override because local port `8332` was already occupied. The documented v31.1.0 mainnet RPC default remains `8332`.
+Port `28332` was a test override because local port `8332` was already occupied. The v31.1.0 source-defined mainnet RPC default is `8337`, distinct from the inherited manual value and the test override.
 
 ## Current read-only methods exercised
 

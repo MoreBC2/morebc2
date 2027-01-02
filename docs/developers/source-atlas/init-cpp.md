@@ -81,7 +81,7 @@ Those observations match the current configuration/source defaults but do not qu
 
 BitcoinII Qt does not act as an RPC server unless server mode is enabled.
 
-The September 11 Windows mainnet test ran `v31.1.0` Qt with `server=1`, loopback-only RPC, and random-cookie authentication. Because local default port `8332` was occupied by unrelated software, MoreBC2 deliberately used `127.0.0.1:28332` as a test override.
+The September 11 Windows mainnet test ran `v31.1.0` Qt with `server=1`, loopback-only RPC, and random-cookie authentication. Because local port `8332` (the inherited manual value) was occupied by unrelated software, MoreBC2 deliberately used `127.0.0.1:28332` as a test override.
 
 That proves current RPC/server startup under the documented override; `28332` is not a BitcoinII network default.
 

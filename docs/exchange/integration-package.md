@@ -50,7 +50,7 @@ This package does not reproduce or license the ShockWave implementation. It reco
 - `COIN`: 100,000,000 base units
 - `MAX_MONEY`: `21000000 * COIN`
 - Default P2P port: 8338
-- Documented v31.1.0 mainnet RPC default: 8332
+- Release-pinned v31.1.0 mainnet RPC default: 8337
 - Message start bytes: `0x42 0x49 0x49 0x21`
 - Genesis hash: `0000000028f062b221c1a8a5cf0244b1627315f7aa5b775b931cfec46dc17ceb`
 - Genesis merkle root: `80d1b4e9ca868f83b88b9301036205876072bdd3ded0ad4dc022e1f9266ddc49`
@@ -92,27 +92,27 @@ Because these address-format values overlap Bitcoin conventions, exchange integr
 
 ## RPC configuration evidence
 
-BitcoinII Core v31.1.0 consistently documents the default mainnet JSON-RPC port as `8332`.
+BitcoinII Core v31.1.0 source defines the default mainnet JSON-RPC port as `8337`. Its generated man pages and example config may retain inherited Bitcoin values; use the implementation as the authority.
 
-Release-pinned evidence includes:
+The following release-pinned generated documentation and example config are useful for option syntax but may not agree with the implementation on port defaults:
 
 - `doc/man/bitcoinII-cli.1`
 - `doc/man/bitcoinII-d.1`
 - `doc/man/bitcoinII-qt.1`
 - `share/examples/bitcoinII.conf`
-- RPC client option handling in source
+- [release-pinned `src/chainparamsbase.cpp`](https://github.com/Bitcoin-II/BitcoinII-Core/blob/8daaf7b12e71d3646eed787f040bf2899a69dc1c/src/chainparamsbase.cpp) (authoritative port defaults)
 
-Documented defaults are:
+Source-defined defaults are:
 
-- Mainnet: `8332`
-- Testnet: `18332`
-- Testnet4: `48332`
-- Signet: `38332`
-- Regtest: `18443`
+- Mainnet: `8337`
+- Testnet: `18337`
+- Testnet4: `48337`
+- Signet: `38337`
+- Regtest: `18447`
 
 The port remains operator-configurable.
 
-The dated 2026-07-10 MoreBC2 test used BitcoinII Core v29.1.0 on Windows with RPC at `127.0.0.1:8337`. That is preserved as historical configuration evidence and should not be described as an alternative v31.1.0 default.
+The dated 2026-07-10 MoreBC2 test used BitcoinII Core v29.1.0 on Windows with RPC at `127.0.0.1:8337`. That is preserved as historical configuration evidence; the identical v31.1.0 default is established independently from the release-pinned source.
 
 BitcoinII's JSON-RPC documentation states that the headless daemon has its JSON-RPC API enabled by default, while the Qt GUI does not expose the RPC server by default unless server mode is enabled.
 

@@ -22,7 +22,7 @@ test('portal rendering keeps the directory audit and fails closed on link drift'
   assert.ok(html.includes(before));
   assert.ok(html.indexOf('## Current pages') < html.indexOf('## Summary'));
   assert.ok(html.endsWith(after));
-  assert.match(html, /Project-listed · direct reachability not established/);
+  assert.match(html, /Project-listed · functionality not independently verified/);
   assert.throws(() => renderEcosystemPortal(before + nav.replace('/ecosystem/wallets/', '/bad/') + after));
 });
 

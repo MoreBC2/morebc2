@@ -68,7 +68,7 @@ Avoid price predictions, investment-return language, unsupported security claims
 | Base unit | 100,000,000 base units per BC2 | `COIN = 100000000`. |
 | Subsidy halving interval | 210,000 blocks | Source-backed. |
 | Mainnet P2P port | `8338` | Chain-parameter authority. |
-| Mainnet RPC default | `8332` | Operator-configurable. |
+| Mainnet RPC default | `8337` | Operator-configurable. |
 | P2PKH / P2SH | prefixes `0` / `5` | Bitcoin-like address overlap is intentional. |
 | Bech32 HRP | `bc` | Source-backed. |
 | Replay protection | active from height `57,750`; domain/fork ID `0x01324342` | Important because address encodings overlap Bitcoin. |

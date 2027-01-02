@@ -23,7 +23,7 @@ export function renderDirectoryGrid() {
 }
 
 export function renderCommunitySpotlight() {
-  return '<aside class="archive-spotlight" aria-label="From the community"><div><p class="archive-kicker">From the community</p><h3>BC2 Radio</h3><p>Blockchain-driven music and network activity visualization, as described in the BitcoinII project directory.</p><p class="archive-evidence">Project-listed · direct reachability not established</p></div><a class="archive-text-action" href="/ecosystem/community-projects/">Discover community creations <span aria-hidden="true">→</span></a></aside>';
+  return '<aside class="archive-spotlight" aria-label="From the community"><div><p class="archive-kicker">From the community</p><h3>BC2 Radio</h3><p>Blockchain-driven music and network activity visualization, as described in the BitcoinII project directory.</p><p class="archive-evidence">Project-listed · functionality not independently verified</p></div><a class="archive-text-action" href="/ecosystem/community-projects/">Discover community creations <span aria-hidden="true">→</span></a></aside>';
 }
 
 export function renderStartingPaths() {

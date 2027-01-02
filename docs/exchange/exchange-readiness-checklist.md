@@ -51,7 +51,7 @@ It is intentionally conservative. A strong source fact can be marked ready while
 | Address formats | Ready / source-confirmed | P2PKH `0`, P2SH `5`, Bech32 `bc`; Bitcoin-like overlap requires replay-protection awareness. |
 | Replay protection | Ready / source-confirmed | Mainnet activation height `57,750`, domain/fork ID `0x01324342`; external signer compatibility remains separately test-bound. |
 | Mainnet P2P port | Ready / source-confirmed | `8338`. |
-| Mainnet RPC default | Ready / source-confirmed | `8332`, operator-configurable. |
+| Mainnet RPC default | Ready / source-confirmed | `8337`, operator-configurable. |
 | DNS seed | Ready as source value | `dnsseed.bitcoin-ii.org.` is release-pinned; operational DNS/peer behavior should still be rechecked for a live deployment. |
 
 ## 3. Explorer and public infrastructure

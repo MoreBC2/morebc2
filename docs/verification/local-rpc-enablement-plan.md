@@ -4,6 +4,8 @@
 **Status:** Planned / Not yet executed  
 **Last reviewed:** 2026-08-27
 
+> **2027-01-01 note:** The historical discussion of inherited port documentation is preserved. For v31.1.0, the [source-defined RPC defaults](../documentation/network-specifications.md#rpc-defaults-and-current-runtime-evidence) supersede it.
+
 > **Public-release privacy note:** Personal local-user path component minimally redacted for public release; technical content otherwise unchanged. The current-tree record is not byte-identical to the original committed version, which remains in Git history.
 
 ## Summary
