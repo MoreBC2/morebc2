@@ -93,11 +93,11 @@ MoreBC2 has bounded Windows evidence for fresh-node startup, outbound peer disco
 
 ## Public API, explorer, and Electrum hierarchy
 
-Current dated MoreBC2 observations distinguish:
+Dated observations and current project links distinguish:
 
-- the **Official BitcoinII Explorer** at `https://bitcoinii.ddns.net/explorer/`, with its own observed API shape;
-- `explorer.bitcoin-ii.org`, a project-linked hostname whose service presentation describes independent/community-funded operation and identifies CapsPool.io infrastructure;
-- supplemental Mempool-style services at `bc2mempool.com` and `bc2.live`;
+- the historical self-identified official DDNS explorer at `https://bitcoinii.ddns.net/explorer/`, with its own September API shape; January reachability not established;
+- `explorer.bitcoin-ii.org`, the primary project-linked explorer and a hostname whose service presentation describes independent/community-funded operation and identifies CapsPool.io infrastructure;
+- the project-linked fallback `bc2mempool.com` and supplemental `bc2.live`;
 - read-only Electrum reachability at `infra1.bitcoin-ii.org:50008` (TCP) and `:50009` (TLS) during the September 11 test.
 
 The three Mempool-style hosts showed closely aligned routes, schemas, responses, and rejection behavior. That does not prove a shared backend, but it also does not prove provider or backend independence. Electrum reachability likewise does not prove history correctness, wallet compatibility, spending behavior, or transaction broadcast.

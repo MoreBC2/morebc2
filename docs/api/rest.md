@@ -8,9 +8,9 @@
 
 ## Summary
 
-MoreBC2 now has current September evidence for two distinct public REST families:
+The September 2026 evidence covered two distinct public REST families; it has not been repeated in January:
 
-1. the **Official BitcoinII Explorer API** at `https://bitcoinii.ddns.net/explorer/`;
+1. the historical self-identified official DDNS explorer API at `https://bitcoinii.ddns.net/explorer/`;
 2. **Mempool-style APIs** on `bc2mempool.com`, `explorer.bitcoin-ii.org`, and `bc2.live`.
 
 Primary evidence: [Public infrastructure smoke test — 2026-09-11](../verification/public-infrastructure-smoke-test-2026-09-11.md).

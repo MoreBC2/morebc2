@@ -58,13 +58,14 @@ It is intentionally conservative. A strong source fact can be marked ready while
 
 | Item | Status | Notes |
 |---|---|---|
-| Official explorer URL | Current-dated observed | `https://bitcoinii.ddns.net/explorer/` was directly checked in the 2026-09-11 infrastructure probe. |
-| Project-linked explorer | Current-dated observed | `https://explorer.bitcoin-ii.org` is reachable and independently run/community-funded. |
-| Explorer shows current blocks | Current-dated observed | Compared public explorers agreed on the same tip during the 2026-09-11 check. |
-| Transaction lookup | Current-dated observed | Public transaction/block lookup surfaces are documented and directly checked. |
-| Address lookup | Current-dated observed | Current project-linked explorer exposes address lookup; recheck at submission time. |
-| REST/WebSocket fallback | Current-dated observed | Official explorer API plus multiple Mempool-style REST/WebSocket surfaces were tested. Backend/operator independence is not fully established. |
-| Electrum reachability | Current-dated observed | `infra1.bitcoin-ii.org` TCP/TLS read-only `server.version` check passed on 2026-09-11. Wallet compatibility/broadcast remains unverified. |
+| Primary project-linked explorer | Frontend observed 2027-01-01 | `https://explorer.bitcoin-ii.org/`; independent operation described by service. Fresh API/tip check needed. |
+| Project-linked fallback | Frontend observed 2027-01-01 | `https://bc2mempool.com/`; independence unverified. |
+| Historical DDNS explorer | Dated evidence only | `https://bitcoinii.ddns.net/explorer/` checked 2026-09-11; January reachability unestablished. |
+| Explorer shows current blocks | Dated September observation | Compared public explorers agreed on the same tip during the 2026-09-11 check. |
+| Transaction lookup | Dated September observation | Public transaction/block lookup surfaces are documented and directly checked. |
+| Address lookup | Dated September observation | Project-linked explorer exposed address lookup; recheck at submission time. |
+| REST/WebSocket fallback | Dated September observation | Historical DDNS explorer API and multiple Mempool-style REST/WebSocket surfaces were tested. Current functionality and backend/operator independence not established. |
+| Electrum reachability | Dated September observation | `infra1.bitcoin-ii.org` TCP/TLS read-only `server.version` check passed on 2026-09-11. Wallet compatibility/broadcast remains unverified. |
 | Uptime / custody-grade reliability | Needs verification | Point-in-time reachability is not long-term availability evidence. |
 | Dedicated network status page | Partial | Public explorers expose useful network/mining data; no custody-grade status/SLA is established. |
 

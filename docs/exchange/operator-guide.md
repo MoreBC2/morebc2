@@ -40,8 +40,9 @@ An exchange integration should document:
 | Replay protection | Active from height `57,750`; fork/domain ID `0x01324342` | `v31.1.0` `chainparams.cpp` |
 | Data restrictions | Consensus-level mitigation active from height `57,750` | `v31.1.0` `chainparams.cpp` and release notes |
 | Block header hash path | double-SHA256 via `HashWriter::GetHash()` | `block.cpp` / `hash.h` |
-| Official explorer | `https://bitcoinii.ddns.net/explorer/` | current public explorer |
-| Project-linked explorer | `https://explorer.bitcoin-ii.org` | independently run/community-funded; CapsPool infrastructure |
+| Primary project-linked explorer | `https://explorer.bitcoin-ii.org/` | project link and frontend observed; independently operated per service presentation |
+| Project-linked fallback | `https://bc2mempool.com/` | frontend observed; independence and API status unverified |
+| Historical DDNS explorer | `https://bitcoinii.ddns.net/explorer/` | September 2026 evidence; January reachability unestablished |
 | Release page | GitHub releases | canonical release page |
 
 ## ShockWave operational note

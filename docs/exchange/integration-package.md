@@ -167,16 +167,16 @@ A fresh isolated regtest workflow on 2026-09-11 successfully created, funded, si
 
 ## Public explorer hierarchy
 
-Current public-facing explorer infrastructure should be described as follows:
+Current public-facing explorer infrastructure should be described using the [project homepage](https://bitcoin-ii.org/) and dated evidence:
 
-1. `https://bitcoinii.ddns.net/explorer/` — **Official BitcoinII Explorer**
-2. `https://explorer.bitcoin-ii.org` — project-linked explorer hosted under the BitcoinII domain, but explicitly independently run and community-funded; its footer identifies infrastructure by CapsPool.io
-3. `https://bc2mempool.com` — supplemental public explorer/API service
-4. `https://bc2.live` — supplemental public explorer/frontend
+1. `https://explorer.bitcoin-ii.org/` — primary project-linked explorer; the service identifies independent/community-funded operation.
+2. `https://bc2mempool.com/` — project-linked fallback.
+3. `https://bc2.live/` — supplemental public explorer/frontend.
+4. `https://bitcoinii.ddns.net/explorer/` — historical self-identified official explorer; September API evidence only, January reachability unestablished.
 
 `bc2.live` must not be counted as an independent redundancy provider merely because it uses a different hostname; backend independence has not been established.
 
-Public explorer reachability is **Publicly observed**, not a custody-grade availability guarantee.
+Frontend visibility was observed in January for the first three. Current REST, synchronization, and custody-grade availability remain unverified.
 
 ## Exchange confirmation evidence and provisional policy
 

@@ -24,22 +24,22 @@ A dated successful check does not establish permanent uptime, backend independen
 
 | Endpoint | Classification | Purpose | Status at dated check | Last checked | Known limitations |
 |---|---|---|---|---|---|
-| `https://bitcoinii.ddns.net/explorer/` | **Official BitcoinII Explorer** | Primary designated explorer with its own public API surface | Reachable; tip/API/blockchain/mining/mempool/block routes directly observed | 2026-09-11 | No SLA implied. Some documented/likely routes are disabled or unavailable; see dated record. |
+| `https://bitcoinii.ddns.net/explorer/` | Historical self-identified official explorer | Distinct dated API surface; January reachability unestablished | Reachable; tip/API/blockchain/mining/mempool/block routes directly observed | 2026-09-11 | No SLA implied. Some documented/likely routes are disabled or unavailable; see dated record. |
 | `https://explorer.bitcoin-ii.org` | **Project-linked, independently operated explorer** | Mempool-style explorer/API hosted under the BitcoinII domain | Reachable; REST, WebSocket, and invalid-broadcast rejection directly observed | 2026-09-11 | Service identifies itself as independently run/community-funded with CapsPool.io infrastructure. Backend independence from other Mempool-style hosts is not established. |
-| `https://bc2mempool.com` | **Supplemental public service** | Mempool-style explorer/API | Reachable; REST, WebSocket, and invalid-broadcast rejection directly observed | 2026-09-11 | Ownership/backend independence/long-term availability not established. |
+| `https://bc2mempool.com` | **Project-linked fallback** | Mempool-style explorer/API | Reachable; REST, WebSocket, and invalid-broadcast rejection directly observed | 2026-09-11 | Ownership/backend independence/long-term availability not established. |
 | `https://bc2.live` | **Supplemental public service** | Mempool-style explorer/API | Reachable; REST, WebSocket, and invalid-broadcast rejection directly observed | 2026-09-11 | Backend independence from other Mempool-style hosts is not established. |
 
 ### Infrastructure interpretation
 
-`bitcoinii.ddns.net/explorer/` is the **Official BitcoinII Explorer** and should be the primary project-designated explorer reference in integration documentation.
+The DDNS explorer identified itself as the official explorer in September 2026. It is a historical reference, not the current primary link. January 2027 direct reachability was unestablished. The [current project homepage](https://bitcoin-ii.org/) links `explorer.bitcoin-ii.org` first and `bc2mempool.com` as fallback.
 
 `explorer.bitcoin-ii.org` is project-linked because it is hosted under the BitcoinII domain, but the service itself states that it is independently run and community-funded, with infrastructure by CapsPool.io. It should therefore not be described as project-operated.
 
-`bc2mempool.com` and `bc2.live` are supplemental services.
+`bc2mempool.com` is the project-linked fallback; `bc2.live` is supplemental.
 
 The 2026-09-11 comparison found the Official BitcoinII Explorer, `explorer.bitcoin-ii.org`, and `bc2.live` at height `58968` with the same best-block hash. Separately, `bc2mempool.com` reported the same tip during the immediately preceding focused probe.
 
-The Official BitcoinII Explorer exposes a materially different API shape from the Mempool-style services. By contrast, `explorer.bitcoin-ii.org`, `bc2mempool.com`, and `bc2.live` showed closely aligned Mempool-style routes, response schemas, mempool/fee values, block data, WebSocket behavior, and invalid-broadcast rejection behavior.
+The historical DDNS explorer exposed a materially different API shape from the Mempool-style services. By contrast, `explorer.bitcoin-ii.org`, `bc2mempool.com`, and `bc2.live` showed closely aligned Mempool-style routes, response schemas, mempool/fee values, block data, WebSocket behavior, and invalid-broadcast rejection behavior.
 
 Those similarities do **not** prove that the three Mempool-style hostnames share one literal backend, but they also do not establish independent redundancy. Do not count them as three independent node/API providers without separate operator/backend evidence.
 

@@ -97,9 +97,9 @@ Current public explorer/API/Electrum observations exist, but public-service reac
 
 MoreBC2 distinguishes:
 
-- the project-linked explorer at `explorer.bitcoin-ii.org` and the historically self-identified official DDNS explorer (current reachability unverified);
-- the project-linked but independently operated `explorer.bitcoin-ii.org`;
-- supplemental Mempool-style services such as `bc2mempool.com` and `bc2.live`;
+- the primary project-linked but independently operated `explorer.bitcoin-ii.org`;
+- the project-linked fallback `bc2mempool.com` and supplemental Mempool-style service `bc2.live`;
+- the historically self-identified official DDNS explorer (January reachability unverified);
 - the Electrum service at `infra1.bitcoin-ii.org` observed in September 2026, pending a new transport/TLS check.
 
 A valid public transaction-broadcast path has not yet been established by MoreBC2.
