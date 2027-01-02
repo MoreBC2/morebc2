@@ -32,7 +32,7 @@ Current source-backed values relevant to this topic:
 - Current post-height-`57750` difficulty adjustment: ShockWave per block.
 - Historical pre-activation behavior: inherited Bitcoin-style 2016-block retargeting.
 - Mainnet P2P port: `8338`.
-- Mainnet RPC default in v31.1.0 documentation/source: `8332`; operator-configurable.
+- Mainnet RPC default in v31.1.0 implementation: `8337`; operator-configurable.
 - Block header hash path: double-SHA256 via `HashWriter::GetHash()`.
 - Chain selection is based on accumulated chainwork rather than block count alone.
 

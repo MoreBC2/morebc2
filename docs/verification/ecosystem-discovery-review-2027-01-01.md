@@ -14,7 +14,7 @@ The [first January currentness record](ecosystem-currentness-2027-01-01.md) rema
 
 | Source | Observation | Remaining uncertainty |
 |---|---|---|
-| [BitcoinII community page](https://bitcoin-ii.org/community/index.html) | Links BC2 Radio and the project social channels. | Radio frontend could not be freshly retrieved; project linkage only. |
+| [BitcoinII community page](https://bitcoin-ii.org/community/index.html) | Links BC2 Radio and the project social channels. | Project linkage verified; functionality and playback not independently verified. |
 | [Hashforge BC2 nodes](https://www.hashforge.online/bc2nodemap/) | Dedicated BitcoinII node map visible. | Peer coverage, network identity measurements, updates not tested. |
 | [KissMyHash BC2 explorer](https://explorer.kissmyhash.com/bc2-bitcoin-ii) | BC2 block explorer and search UI visible. | No independent current-tip or transaction-query check. |
 | [AxeBC2 source](https://github.com/WillItMod/AxeBC2) | App recipe and source-available BSL license described. | Build, deployment, software terms, runtime v31 compatibility not independently tested. |

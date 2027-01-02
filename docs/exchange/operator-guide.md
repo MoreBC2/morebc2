@@ -34,14 +34,15 @@ An exchange integration should document:
 | Ticker | `BC2` — source-confirmed | v31.1.0 `src/policy/feerate.h` and BitcoinII UI/source references |
 | Current release | `v31.1.0`, published 2026-08-29 | canonical GitHub release page |
 | Mainnet P2P port | `8338` | `v31.1.0` `chainparams.cpp` |
-| Mainnet RPC port | `8332` documented v31.1.0 default; operator-configurable | v31.1.0 man pages, example configuration, and RPC source |
+| Mainnet RPC port | `8337` v31.1.0 implementation default; operator-configurable | [release-pinned `src/chainparamsbase.cpp`](https://github.com/Bitcoin-II/BitcoinII-Core/blob/8daaf7b12e71d3646eed787f040bf2899a69dc1c/src/chainparamsbase.cpp) |
 | Target block spacing | 10 minutes | `v31.1.0` `chainparams.cpp` |
 | Difficulty adjustment | ShockWave per-block adjustment from height `57,750` | `v31.1.0` `chainparams.cpp` / `pow.cpp` |
 | Replay protection | Active from height `57,750`; fork/domain ID `0x01324342` | `v31.1.0` `chainparams.cpp` |
 | Data restrictions | Consensus-level mitigation active from height `57,750` | `v31.1.0` `chainparams.cpp` and release notes |
 | Block header hash path | double-SHA256 via `HashWriter::GetHash()` | `block.cpp` / `hash.h` |
-| Official explorer | `https://bitcoinii.ddns.net/explorer/` | current public explorer |
-| Project-linked explorer | `https://explorer.bitcoin-ii.org` | independently run/community-funded; CapsPool infrastructure |
+| Primary project-linked explorer | `https://explorer.bitcoin-ii.org/` | project link and frontend observed; independently operated per service presentation |
+| Project-linked fallback | `https://bc2mempool.com/` | frontend observed; independence and API status unverified |
+| Historical DDNS explorer | `https://bitcoinii.ddns.net/explorer/` | September 2026 evidence; January reachability unestablished |
 | Release page | GitHub releases | canonical release page |
 
 ## ShockWave operational note
@@ -62,9 +63,9 @@ BC2 retains Bitcoin-like address encodings, including P2PKH prefix `0`, P2SH pre
 
 BitcoinII Core RPC should not be exposed to untrusted networks.
 
-BitcoinII Core v31.1.0 consistently documents `8332` as the default mainnet JSON-RPC port. The port is configurable.
+BitcoinII Core v31.1.0 source defines `8337` as the default mainnet JSON-RPC port; older generated manual values are inherited and inconsistent. The port is configurable.
 
-A dated MoreBC2 v29.1.0 Windows test used `127.0.0.1:8337`; that value is historical configuration evidence only and is not the v31.1.0 documented default.
+A dated MoreBC2 v29.1.0 Windows test used `127.0.0.1:8337`; that observation is historical configuration evidence. The same number is independently established as the v31.1.0 implementation default from source.
 
 The v31 JSON-RPC documentation states that the headless daemon enables its RPC API by default, while the Qt GUI requires server mode for network RPC access.
 

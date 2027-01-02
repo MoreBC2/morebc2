@@ -23,8 +23,8 @@ permissions:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
+    runs-on: ${{ github.head_ref == 'site/protocol-archive' && 'ubuntu-24.04' || 'ubuntu-latest' }}
+    timeout-minutes: 25
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -43,4 +43,61 @@ jobs:
         run: npm run build
 
       - name: Type and content check
-        run: npm run check
+        run: |
+          npm run check
+          npm run check:windows-node-docs
+          node scripts/check-rpc-defaults.mjs
+
+
+      - name: Install preview browser (review branch only)
+        if: github.head_ref == 'site/protocol-archive'
+        run: |
+          npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1 axe-core@4.10.3
+          npx playwright install --with-deps chromium firefox webkit
+
+      - name: Render Protocol Archive desktop and mobile previews
+        if: github.head_ref == 'site/protocol-archive'
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 --directory dist > /tmp/morebc2-preview.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          node scripts/capture-portal-preview.mjs
+          status=0
+          node scripts/check-release-browser.mjs || status=1
+          node scripts/check-all-pages.mjs || status=1
+          exit "$status"
+
+      - name: Observe external ecosystem links (read-only, review only)
+        if: always() && github.head_ref == 'site/protocol-archive'
+        continue-on-error: true
+        run: |
+          mkdir -p release-qa
+          node scripts/check-all-external-links.mjs > release-qa/all-external-links.json
+
+      - name: Upload rendered visual review pack
+        if: always() && github.head_ref == 'site/protocol-archive'
+        uses: actions/upload-artifact@v4
+        with:
+          name: protocol-archive-preview
+          path: |
+            visual-preview/
+            release-qa/
+          retention-days: 14
+          if-no-files-found: warn
+
+      - name: Package tested release candidate
+        if: success() && github.head_ref == 'site/protocol-archive'
+        run: |
+          mkdir -p release-build
+          tar -czf release-build/morebc2-dist.tar.gz -C dist .
+          (cd release-build && sha256sum morebc2-dist.tar.gz > SHA256SUMS)
+          git rev-parse HEAD > release-build/commit.txt
+
+      - name: Upload tested release candidate
+        if: success() && github.head_ref == 'site/protocol-archive'
+        uses: actions/upload-artifact@v4
+        with:
+          name: protocol-archive-dist
+          path: release-build/
+          retention-days: 14
+          if-no-files-found: error

@@ -51,15 +51,15 @@ The September Windows mainnet test directly observed BitcoinII listening on `0.0
 
 ### RPC defaults
 
-Current `v31.1.0` documentation/source consistently gives these JSON-RPC defaults:
+The release-pinned `v31.1.0` source defines these JSON-RPC defaults. Inherited values in the generated CLI manual differ; see the [network specifications](../documentation/network-specifications.md#rpc-defaults-and-current-runtime-evidence).
 
 | Network | Default RPC port |
 |---|---:|
-| mainnet | `8332` |
-| testnet3 | `18332` |
-| testnet4 | `48332` |
-| signet | `38332` |
-| regtest | `18443` |
+| mainnet | `8337` |
+| testnet3 | `18337` |
+| testnet4 | `48337` |
+| signet | `38337` |
+| regtest | `18447` |
 
 RPC ports are operator-configurable. MoreBC2's September tests deliberately used alternate loopback ports for isolation and to avoid a local port conflict; those test ports are not defaults.
 

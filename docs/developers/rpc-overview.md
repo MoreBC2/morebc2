@@ -24,13 +24,13 @@ Current chain-parameter RPC defaults are:
 
 | Network | RPC port |
 |---|---:|
-| mainnet | `8332` |
-| testnet3 | `18332` |
-| signet | `38332` |
-| regtest | `18443` |
-| testnet4 | `48332` |
+| mainnet | `8337` |
+| testnet3 | `18337` |
+| signet | `38337` |
+| regtest | `18447` |
+| testnet4 | `48337` |
 
-A historical MoreBC2 v29 mainnet test used configured loopback RPC on `8337`; that was not a universal BitcoinII mainnet default.
+The old MoreBC2 v29 mainnet test used configured loopback RPC on `8337`; the v31 default of `8337` is separately established by release-pinned source, not the historical test.
 
 The September 11 v31 tests intentionally selected alternate loopback-only ports because local port occupancy/isolation mattered to the test. Those test ports are not network defaults either.
 

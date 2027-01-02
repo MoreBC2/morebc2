@@ -77,7 +77,7 @@ Current source-backed documentation includes:
 - accumulated-chainwork best-chain selection;
 - ShockWave-aware candidate-time / `nBits` handling in mining/template paths;
 - wallet/raw/PSBT/mempool/block/cache replay-domain propagation;
-- current mainnet P2P `8338`, RPC default `8332`, and current chain/network constants.
+- current mainnet P2P `8338`, RPC implementation default `8337`, and current chain/network constants.
 
 Current runtime evidence includes:
 

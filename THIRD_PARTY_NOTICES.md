@@ -52,6 +52,8 @@ Direct framework and tooling families include:
 - [`@astrojs/check`](https://github.com/withastro/astro) — MIT; and
 - [TypeScript](https://github.com/microsoft/TypeScript) — Apache License 2.0.
 
+The MoreBC2 search override at `src/components/ArchiveSearch.astro` adapts [Starlight 0.41.7 Search.astro](https://github.com/withastro/starlight/blob/%40astrojs/starlight%400.41.7/packages/starlight/components/Search.astro) (Git blob `d8c80d826995d6c8ce598aa618ddf7ea575ecadc`) to initialize search on demand and handle load failure. The original Astro contributors MIT copyright and license are retained verbatim at `public/licenses/starlight.txt` (served as `/licenses/starlight.txt`).
+
 Those references summarize direct package metadata; the packages’ own files and repositories control. Transitive packages retain their own licenses. The lockfile contains 561 package entries, but the built site does not necessarily distribute every listed package. License and notice obligations must be evaluated against the actual artifact that is published or distributed. A reviewed artifact-specific dependency license bundle has not yet been generated.
 
 ## Assets
@@ -59,6 +61,8 @@ Those references summarize direct package metadata; the packages’ own files an
 The current `public/favicon.svg` is an original MoreBC2 project asset independently created from basic SVG geometry specifically for this repository. No third-party artwork, logo, font, image, downloaded SVG, or source asset was used. It is included in the MoreBC2 MIT-licensed software/tooling/asset scope.
 
 The prior favicon with unresolved provenance was removed and is not the current asset. Any future third-party logo, screenshot, icon, font, image, or dataset must be recorded separately with its source and applicable terms.
+
+The unmodified `public/brand/bitcoinii/BitcoinII.PNG` is the Bitcoin II emblem, obtained from the project-provided [ForThirdParties branding repository](https://github.com/Bitcoin-II/ForThirdParties/blob/main/BitcoinII.PNG) (Git blob `dca0a028e7cb62157b2f19948233ac444ff583b2`). The BitcoinII project [community page](https://bitcoin-ii.org/community/index.html) directs third parties to that repository. The repository-level GPL-3.0 license is preserved at [public/brand/bitcoinii/LICENSE.txt](public/brand/bitcoinii/LICENSE.txt). A separate logo-specific trademark policy was not located; the emblem identifies BitcoinII, not MoreBC2, and is outside MoreBC2's license grants. Confirm applicable brand terms before production distribution.
 
 ## Detailed audit
 

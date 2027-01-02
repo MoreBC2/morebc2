@@ -101,15 +101,15 @@ The September mainnet runtime directly observed BitcoinII listening on `0.0.0.0:
 
 ### JSON-RPC
 
-Current v31 documentation consistently gives:
+The release-pinned v31.1.0 source defines these defaults; inherited values in the generated CLI manual differ. See [network specifications](../documentation/network-specifications.md#rpc-defaults-and-current-runtime-evidence).
 
 | Network | Default RPC port |
 |---|---:|
-| mainnet | `8332` |
-| testnet3 | `18332` |
-| testnet4 | `48332` |
-| signet | `38332` |
-| regtest | `18443` |
+| mainnet | `8337` |
+| testnet3 | `18337` |
+| testnet4 | `48337` |
+| signet | `38337` |
+| regtest | `18447` |
 
 These are defaults, not mandatory values. Operators can select a different `rpcport`.
 
@@ -180,7 +180,7 @@ Keep these evidence classes separate:
 
 | Type | Example |
 |---|---|
-| Source/default | mainnet RPC default `8332` |
+| Source/default | mainnet RPC source default `8337` |
 | Runtime observation | September test RPC on `127.0.0.1:28332` |
 | Source/runtime agreement | mainnet P2P `8338` |
 | Operator recommendation | keep RPC off untrusted networks |

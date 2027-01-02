@@ -51,8 +51,9 @@ Avoid price predictions, investment-return language, unsupported security claims
 | Source repository | https://github.com/Bitcoin-II/BitcoinII-Core | Canonical public reference implementation used by MoreBC2. |
 | Release page | https://github.com/Bitcoin-II/BitcoinII-Core/releases | Recheck latest release immediately before submission. |
 | Current documented release | `v31.1.0` | Published 2026-08-29. |
-| Official explorer | https://bitcoinii.ddns.net/explorer/ | Current-dated reachability evidence exists. |
-| Project-linked explorer | https://explorer.bitcoin-ii.org | Independently run/community-funded; not the same classification as the official explorer. |
+| Primary project-linked explorer | https://explorer.bitcoin-ii.org/ | Current project link and frontend observed; independent operation described by service; recheck API and tip. |
+| Project-linked fallback | https://bc2mempool.com/ | Current project link; backend independence not established. |
+| Historical DDNS explorer | `https://bitcoinii.ddns.net/explorer/` | September 2026 evidence only; January 2027 reachability unestablished. Not the primary listing URL. |
 | License / source-use status | See integration-package licensing note | Do not reduce the v31 ShockWave source notice to a blanket MIT claim. |
 | Technical contact | [official/maintainer-approved process] | Not yet canonically established by MoreBC2. |
 
@@ -68,7 +69,7 @@ Avoid price predictions, investment-return language, unsupported security claims
 | Base unit | 100,000,000 base units per BC2 | `COIN = 100000000`. |
 | Subsidy halving interval | 210,000 blocks | Source-backed. |
 | Mainnet P2P port | `8338` | Chain-parameter authority. |
-| Mainnet RPC default | `8332` | Operator-configurable. |
+| Mainnet RPC default | `8337` | Operator-configurable. |
 | P2PKH / P2SH | prefixes `0` / `5` | Bitcoin-like address overlap is intentional. |
 | Bech32 HRP | `bc` | Source-backed. |
 | Replay protection | active from height `57,750`; domain/fork ID `0x01324342` | Important because address encodings overlap Bitcoin. |
@@ -98,7 +99,7 @@ Fill this immediately before submission rather than copying an old height:
 
 | Field | Value | Source / note |
 |---|---|---|
-| Official explorer reachable | [Yes/No + timestamp] | Use direct current check. |
+| Primary project-linked explorer reachable | [Yes/No + timestamp] | Use direct current check. |
 | Latest checked height | [height] | Record exact time/source. |
 | Latest checked block time | [time] | Record exact time/source. |
 | Transaction lookup | [Yes/No + tested URL] | Current MoreBC2 evidence exists; recheck at submission. |

@@ -23,8 +23,12 @@ NonKYC and NestEx explicitly reported 50 confirmations in September 2026; no fre
 
 - [Upstream homepage](https://bitcoin-ii.org/) now describes ShockWave adjustment per block from height 57,750; the September observation of stale pre-ShockWave homepage wording is superseded.
 - [Latest GitHub release metadata](https://api.github.com/repos/Bitcoin-II/BitcoinII-Core/releases/latest) returned v31.1.0, published 2026-08-29. Release binary authentication and new runtime testing are outside this check.
-- [v29 RPC material](https://bitcoin-ii.org/bitcoinii-corerpc-commands-v29.html) remains historical/version-scoped; use release-pinned v31 documentation/source for current behavior.
+- The former v29 RPC reference (`https://bitcoin-ii.org/bitcoinii-corerpc-commands-v29.html`) is historical; direct HEAD returned 404 during the January link check. Use release-pinned v31 documentation/source for current behavior.
 - The homepage identifies [thebitcoinii.org](https://thebitcoinii.org/) as a mirror. The [community page](https://bitcoin-ii.org/community/index.html) provides the current community links, including BC2 Radio; this does not independently verify community project operations.
+
+## Source-default recheck
+
+The [v31.1.0 implementation at the release commit](https://github.com/Bitcoin-II/BitcoinII-Core/blob/8daaf7b12e71d3646eed787f040bf2899a69dc1c/src/chainparamsbase.cpp) defines RPC defaults of 8337 (mainnet), 18337 (testnet3), 48337 (testnet4), 38337 (signet), and 18447 (regtest). The pinned generated CLI manual retains inherited Bitcoin port numbers. Current MoreBC2 guidance follows the implementation; the dated Windows tests used explicit overrides and have not been repeated. See [network specifications](../documentation/network-specifications.md#rpc-defaults-and-current-runtime-evidence).
 
 ## Wallets
 

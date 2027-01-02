@@ -12,7 +12,7 @@ All entries below were reviewed on 2027-01-01 using the linked public material. 
 
 | Project | What it describes | Evidence |
 |---|---|---|
-| [BC2 Radio](https://bc2radio.com/) | Blockchain-driven music and network activity visualization. | Project-listed on the [BitcoinII community page](https://bitcoin-ii.org/community/index.html); direct radio page retrieval was inconclusive. |
+| [BC2 Radio](https://bc2radio.com/) | Blockchain-driven music and network activity visualization. | Project-listed on the [BitcoinII community page](https://bitcoin-ii.org/community/index.html); functionality and playback have not been independently verified. |
 | [Hashforge BC2 node map](https://www.hashforge.online/bc2nodemap/) | A BitcoinII network node visualization. | Page observed; peer discovery coverage and freshness not tested. |
 | [KissMyHash BC2 explorer](https://explorer.kissmyhash.com/bc2-bitcoin-ii) | Multi-chain explorer with BC2 block and transaction search. | Page observed; tip synchronization not established. |
 | [BitcoinII Dashboard by kleokzwo](https://github.com/kleokzwo/health_check) | Self-hosted health dashboard and explorer for a BC2 full node. | Source documented; deployment and version compatibility not tested. |

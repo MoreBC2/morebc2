@@ -28,9 +28,9 @@ Public service observations should be described with the narrowest supported cla
 
 | Service | Classification | API family | Last checked |
 |---|---|---|---|
-| `https://bitcoinii.ddns.net/explorer/` | **Official BitcoinII Explorer** | Distinct explorer API, version `2.0.0` in test | 2026-09-11 |
+| `https://bitcoinii.ddns.net/explorer/` | Historical self-identified official explorer; January reachability unestablished | Distinct explorer API, version `2.0.0` in test | 2026-09-11 |
 | `https://explorer.bitcoin-ii.org` | Project-linked, independently operated according to service presentation; CapsPool.io infrastructure noted in footer | Mempool-style REST + WebSocket | 2026-09-11 |
-| `https://bc2mempool.com` | Supplemental public service | Mempool-style REST + WebSocket | 2026-09-11 |
+| `https://bc2mempool.com` | Project-linked fallback | Mempool-style REST + WebSocket | 2026-09-11 |
 | `https://bc2.live` | Supplemental public service | Mempool-style REST + WebSocket | 2026-09-11 |
 
 Project linkage by hostname should not be converted into a claim of project operation without stronger operator evidence.

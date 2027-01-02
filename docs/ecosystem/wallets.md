@@ -79,15 +79,15 @@ The project wallet page links this beta. A beta invitation is not a general App 
 
 ## `Bitcoin-II/wallet-bc2`
 
-**Status:** Observed source project / Runtime and security behavior not tested by MoreBC2  
-**Official:** Hosted in the Bitcoin-II GitHub organization; current recommendation status not established  
+**Status:** Historical source observation; public URL returned HTTP 404 on 2027-01-01 / Runtime and security behavior not tested by MoreBC2  
+**Official:** Previously hosted in the Bitcoin-II GitHub organization; current availability and recommendation status not established  
 **Type:** Web-based wallet source  
-**Source:** https://github.com/Bitcoin-II/wallet-bc2  
+**Historical source:** `https://github.com/Bitcoin-II/wallet-bc2`  
 **Last checked:** 2026-09-12
 
-The repository describes a web wallet with client-side key generation/import/signing, HD/WIF/HEX handling, BC2 send/receive, UTXO handling, and a reverse-proxied BC2-node backend. It also documents on-chain encrypted messaging and multiple address types.
+The September 2026 repository observation described a web wallet with client-side key generation/import/signing, HD/WIF/HEX handling, BC2 send/receive, UTXO handling, and a reverse-proxied BC2-node backend. It also documents on-chain encrypted messaging and multiple address types.
 
-The repository's presence in the Bitcoin-II organization is direct evidence of project-org hosting. It does **not** by itself establish that the wallet is the preferred current wallet, production hardened, v31 replay-protection compatible in every signing path, or independently security reviewed.
+The September observation was direct evidence of project-org hosting at that time. A public HEAD request to the repository URL returned HTTP 404 on 2027-01-01; this does not establish whether it moved, became private, or was removed. It does **not** by itself establish that the wallet is the preferred current wallet, production hardened, v31 replay-protection compatible in every signing path, or independently security reviewed.
 
 MoreBC2 has not run or security-audited this wallet.
 

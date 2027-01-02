@@ -62,7 +62,7 @@ That similarity is useful compatibility evidence, but it does not prove they run
 
 ## Official explorer is different
 
-The Official BitcoinII Explorer at `https://bitcoinii.ddns.net/explorer/` exposes a materially different API shape and server behavior. It should not be described as another interchangeable mempool.space-compatible backend.
+The historical DDNS explorer at `https://bitcoinii.ddns.net/explorer/` exposed a materially different API shape and server behavior during the September 2026 test; January reachability remains unestablished. It should not be described as another interchangeable mempool.space-compatible backend.
 
 ## Assumptions developers should not make
 

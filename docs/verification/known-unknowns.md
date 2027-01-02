@@ -189,7 +189,7 @@ A verified Core commit author email and GitHub Issues exist, but those should no
 These are no longer treated as unknowns:
 
 - ticker `BC2` and base unit `sat2` in current source;
-- current mainnet P2P port `8338` and RPC default `8332`;
+- current mainnet P2P port `8338` and RPC implementation default `8337`;
 - current v31 ShockWave activation/basic algorithm identity;
 - source path for replay protection;
 - source path for consensus data restrictions;

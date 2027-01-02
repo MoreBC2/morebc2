@@ -51,20 +51,21 @@ It is intentionally conservative. A strong source fact can be marked ready while
 | Address formats | Ready / source-confirmed | P2PKH `0`, P2SH `5`, Bech32 `bc`; Bitcoin-like overlap requires replay-protection awareness. |
 | Replay protection | Ready / source-confirmed | Mainnet activation height `57,750`, domain/fork ID `0x01324342`; external signer compatibility remains separately test-bound. |
 | Mainnet P2P port | Ready / source-confirmed | `8338`. |
-| Mainnet RPC default | Ready / source-confirmed | `8332`, operator-configurable. |
+| Mainnet RPC default | Ready / source-confirmed | `8337`, operator-configurable. |
 | DNS seed | Ready as source value | `dnsseed.bitcoin-ii.org.` is release-pinned; operational DNS/peer behavior should still be rechecked for a live deployment. |
 
 ## 3. Explorer and public infrastructure
 
 | Item | Status | Notes |
 |---|---|---|
-| Official explorer URL | Current-dated observed | `https://bitcoinii.ddns.net/explorer/` was directly checked in the 2026-09-11 infrastructure probe. |
-| Project-linked explorer | Current-dated observed | `https://explorer.bitcoin-ii.org` is reachable and independently run/community-funded. |
-| Explorer shows current blocks | Current-dated observed | Compared public explorers agreed on the same tip during the 2026-09-11 check. |
-| Transaction lookup | Current-dated observed | Public transaction/block lookup surfaces are documented and directly checked. |
-| Address lookup | Current-dated observed | Current project-linked explorer exposes address lookup; recheck at submission time. |
-| REST/WebSocket fallback | Current-dated observed | Official explorer API plus multiple Mempool-style REST/WebSocket surfaces were tested. Backend/operator independence is not fully established. |
-| Electrum reachability | Current-dated observed | `infra1.bitcoin-ii.org` TCP/TLS read-only `server.version` check passed on 2026-09-11. Wallet compatibility/broadcast remains unverified. |
+| Primary project-linked explorer | Frontend observed 2027-01-01 | `https://explorer.bitcoin-ii.org/`; independent operation described by service. Fresh API/tip check needed. |
+| Project-linked fallback | Frontend observed 2027-01-01 | `https://bc2mempool.com/`; independence unverified. |
+| Historical DDNS explorer | Dated evidence only | `https://bitcoinii.ddns.net/explorer/` checked 2026-09-11; January reachability unestablished. |
+| Explorer shows current blocks | Dated September observation | Compared public explorers agreed on the same tip during the 2026-09-11 check. |
+| Transaction lookup | Dated September observation | Public transaction/block lookup surfaces are documented and directly checked. |
+| Address lookup | Dated September observation | Project-linked explorer exposed address lookup; recheck at submission time. |
+| REST/WebSocket fallback | Dated September observation | Historical DDNS explorer API and multiple Mempool-style REST/WebSocket surfaces were tested. Current functionality and backend/operator independence not established. |
+| Electrum reachability | Dated September observation | `infra1.bitcoin-ii.org` TCP/TLS read-only `server.version` check passed on 2026-09-11. Wallet compatibility/broadcast remains unverified. |
 | Uptime / custody-grade reliability | Needs verification | Point-in-time reachability is not long-term availability evidence. |
 | Dedicated network status page | Partial | Public explorers expose useful network/mining data; no custody-grade status/SLA is established. |
 
@@ -158,7 +159,7 @@ See [Deposit monitoring](deposit-monitoring.md) and [Exchange confirmation evide
 |---|---|---|
 | Exchange target matrix | Current-dated draft | Refreshed 2026-09-12 with existing venues separated from prospective targets and dead targets removed. |
 | Listing packet template | Current-dated draft | Refreshed 2026-09-12 with stable BC2 facts, evidence links, confirmation guidance, and applicant-authority wording. |
-| Applicant-authority check | Required per exchange | XeggeX and high-barrier venues make this an explicit pre-submission check. |
+| Applicant-authority check | Required per exchange | Some venues make this an explicit pre-submission check; always verify current requirements and applicant authorization. |
 | Submission tracker | Missing | Track date, submitter, authority, exchange, response, and requested changes. |
 | Standard cover note | Draft | Authorized-representative and independent-contributor variants now exist in the packet template. |
 | Technical follow-up template | Missing / incomplete | Useful after first exchange response. |

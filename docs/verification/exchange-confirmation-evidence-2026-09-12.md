@@ -42,7 +42,7 @@ For MoreBC2 documentation, **do not describe six confirmations as making a BC2 t
 
 Sources:
 
-- CoinEx API documentation: https://docs.coinex.com/api/v2/assets/deposit-withdrawal/http/list-all-deposit-withdrawal-config
+- Historical CoinEx API documentation (domain no longer resolved in January 2027): `https://docs.coinex.com/api/v2/assets/deposit-withdrawal/http/list-all-deposit-withdrawal-config`
 - CoinEx BC2 listing announcement: https://coinex-announcement.zendesk.com/hc/en-us/articles/41890315584916-CoinEx-Will-List-BC2-BitcoinII-on-Oct-6-2025
 
 ## NonKYC
@@ -69,7 +69,7 @@ The public semantics of `securityConfirmsRequired = 20` were not established. Be
 
 Source:
 
-- NonKYC public API base used by its public client: https://api.nonkyc.io/api/v2
+- NonKYC public API base used by its public client: `https://api.nonkyc.io/api/v2` (not a standalone endpoint; its root returned 404 on 2027-01-01, which does not establish asset endpoint availability).
 
 ## NestEx
 

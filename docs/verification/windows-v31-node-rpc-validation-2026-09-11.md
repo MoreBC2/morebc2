@@ -315,12 +315,14 @@ The final `stop` request was sent at `2026-09-11T22:15:15.7432120-04:00`. The pr
 
 The disposable data directory was left stopped and intact for auditability. It is not an installed or existing BitcoinII data directory.
 
+> **2027-01-01 source correction:** The original report treated the inherited CLI manual port as the default. [release-pinned `src/chainparamsbase.cpp`](https://github.com/Bitcoin-II/BitcoinII-Core/blob/8daaf7b12e71d3646eed787f040bf2899a69dc1c/src/chainparamsbase.cpp) defines mainnet RPC as `8337`. No new runtime test was conducted; the historical occupation of `8332` and explicit port `28332` are unchanged. The default-port binding was not exercised.
+
 ## Defaults and source expectations
 
 | Setting | Source/default expectation | Runtime observation | Result |
 |---|---|---|---|
 | Network | Mainnet absent a test-chain selector | `chain = "main"` | Match |
-| Mainnet RPC | `8332`, operator-configurable | `8332` was occupied by unrelated CapStash; explicit loopback test port `28332` used | Qualified match; default not bound in this test |
+| Mainnet RPC | `8337`, operator-configurable (source correction) | `8332` was occupied by unrelated CapStash; explicit loopback test port `28332` used | Override tested; default not bound in this test |
 | Mainnet P2P | `8338` in v31.1.0 chain parameters | Qt listened on `0.0.0.0:8338`; peers used `:8338` | Match |
 | `txindex` | `DEFAULT_TXINDEX = false` | `getindexinfo = {}` | Match |
 | Pruning | `-prune` defaults to `0`/disabled | `getblockchaininfo.pruned = false`; log reported non-prune mode | Match |
@@ -339,7 +341,7 @@ The test configuration did not set the index or pruning options. Runtime observa
 | Existing-wallet/datadir isolation | PASS | Empty wallet RPCs before creation; only the new disposable wallet observed; default directory not inspected |
 | Startup in server mode | PASS | RPC and network threads started; `Done loading`; loopback RPC listener present |
 | Mainnet status | PASS | `getblockchaininfo.chain = main` |
-| RPC default handling | PASS WITH DEVIATION | Documented `8332` was occupied; explicit loopback `28332` used consistently |
+| RPC override handling | PASS; DEFAULT NOT TESTED | Inherited manual value `8332` was occupied; explicit loopback `28332` used consistently |
 | Cookie authentication | PASS | Random cookie created in disposable directory, used in memory, and removed at shutdown |
 | Requested node/network RPCs | PASS | `getnetworkinfo`, `getblockchaininfo`, `getmempoolinfo`, summarized `getpeerinfo`, `getnettotals`, `uptime`, `getchaintips` all returned successfully |
 | `getindexinfo` availability | PASS | RPC present and returned `{}` |
@@ -356,7 +358,7 @@ No required check failed. Qualified or bounded results are called out rather tha
 ## Notable deviations and observations
 
 1. **No local v31.1.0 headless daemon or matching CLI was available.** The released Qt binary was used with `-server=1`, and RPC was sent directly over loopback HTTP. The older v29.1.0 daemon/CLI installation was not used.
-2. **Port `8332` was already occupied by an unrelated CapStash process.** The isolated node used `127.0.0.1:28332`. This test therefore confirms the documented default through source/release documentation and confirms operator override behavior at runtime; it does not show the v31 binary successfully binding `8332` on this host.
+2. **Port `8332` was already occupied by an unrelated CapStash process.** The isolated node used `127.0.0.1:28332`. This test confirms operator override behavior at runtime only. It does not show the v31 binary binding its source-defined default `8337` on this host.
 3. **The Qt `-version` action used an About window rather than console output.** Runtime log and RPC identity supplied stronger execution evidence.
 4. **The disposable wallet was not auto-loaded after restart.** It remained discoverable through `listwalletdir` and loaded successfully only when explicitly named. Operators should not assume `createwallet` makes a wallet load automatically on later starts unless they explicitly test or configure that behavior.
 5. **The log contained one RPC-bind warning after logging the same bind target twice.** The same RPC settings were present in the config and repeated on the command line. One listener on `127.0.0.1:28332` started successfully and served every request. Future test commands can avoid repeating identical RPC bind settings in both places.

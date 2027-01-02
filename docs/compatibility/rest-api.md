@@ -33,7 +33,7 @@ All three also exposed `/api/tx` POST routes that rejected deliberately invalid 
 
 ## Official BitcoinII Explorer
 
-The Official BitcoinII Explorer at `https://bitcoinii.ddns.net/explorer/` exposes a separate API family. Current successful routes included:
+The historical DDNS explorer at `https://bitcoinii.ddns.net/explorer/` exposed a separate API family in September 2026. January reachability remains unestablished. Dated successful routes included:
 
 - `/api/blocks/tip`
 - `/api/version`

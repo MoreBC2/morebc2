@@ -18,7 +18,7 @@ The three Mempool-style hosts directly checked were:
 - `https://explorer.bitcoin-ii.org`
 - `https://bc2.live`
 
-The Official BitcoinII Explorer at `https://bitcoinii.ddns.net/explorer/` exposes a materially different API and should not be grouped into this compatibility class.
+The historical DDNS explorer at `https://bitcoinii.ddns.net/explorer/` exposed a materially different API in September 2026 and should not be grouped into this compatibility class. January reachability remains unestablished.
 
 ## Current observed similarities
 

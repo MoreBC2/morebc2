@@ -89,7 +89,7 @@ Current BitcoinII mainnet source uses:
 
 **Risk:** integrations may hard-code ports from inherited Bitcoin examples or historical MoreBC2 tests.
 
-Current mainnet RPC default is `8332`, but RPC is operator-configurable. Earlier MoreBC2 v29 testing used `8337`, while the bounded v31 Windows validation used a temporary loopback test port `28332` because `8332` was already occupied by unrelated software.
+Current mainnet RPC implementation default is `8337`, but RPC is operator-configurable. The generated manual retains inherited values. Earlier MoreBC2 v29 testing used `8337`, while the bounded v31 Windows validation used a temporary loopback test port `28332` because `8332` was already occupied by unrelated software.
 
 Neither historical nor test-only ports should be promoted as a BC2 default.
 

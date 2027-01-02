@@ -81,7 +81,7 @@ Do not claim:
 - production-wallet or custody safety from isolated tests;
 - successful public-network transaction broadcast;
 - external-signer compatibility after replay-protection activation;
-- that an operator should use the historical `8337` RPC port or the test-only `28332` port as a default.
+- that a dated configuration or the test-only `28332` port establishes a universal RPC default. The v31 mainnet default `8337` is established independently by source.
 
 Safe wording:
 
